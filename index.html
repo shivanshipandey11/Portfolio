@@ -588,6 +588,17 @@
           </div>
         </div>
       </div>
+      <!-- decorative code block -->
+      <div class="hero__code-block" aria-hidden="true">
+        <pre><code><span class="kw">class</span> <span class="cls">Developer</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        self.name  = <span class="str">"Shivanshi"</span>
+        self.role  = <span class="str">"Student"</span>
+        self.skills = [<span class="str">"Python"</span>]
+
+    <span class="kw">def</span> <span class="fn">motto</span>(self):
+        <span class="kw">return</span> <span class="str">"Keep learning!"</span></code></pre>
+      </div>
     </section>
 
     <!-- ==========================================================================
@@ -629,8 +640,16 @@
               </div>
             </div>
           </div>
-
-          <div class="about-text">
+          <div class="about__text">
+            <!--
+              ✏️ ABOUT ME — EDIT THIS PARAGRAPH
+              The rubric requires 3–5 sentences covering:
+                • Your degree program
+                • Current academic year
+                • Areas of technical focus
+                • Professional objectives (target roles / internships)
+              Do NOT leave generic filler — it will cost marks.
+            -->
             <p>
               I am a <strong>third-year undergraduate student</strong> pursuing a <strong>Bachelor of Technology in Computer Science and Engineering</strong> at Dr. A.P.J. Abdul Kalam Technical University. My technical focus centers on <strong>version control systems architecture</strong>, <strong>Git internal plumbing (object store, index, and refspecs)</strong>, and developing <strong>automated prediction-and-verification testing suites</strong>.
             </p>
@@ -1564,6 +1583,59 @@
             </article>
           </div>
         </div>
+
+        <!-- ── Achievements ───────────────────────── -->
+        <div class="edu-block">
+          <h3 class="edu-block__heading">🏆 Achievements</h3>
+          <div class="achievements-list">
+
+            <!--
+              ✏️ HACKATHON 1 — Fill in name, date, and verification link.
+              The rubric REQUIRES dates and verification links for full marks.
+            -->
+            <div class="achievement-card">
+              <div class="achievement-card__icon" aria-hidden="true">🏅</div>
+              <div>
+                <h4>
+                  <!-- ✏️ REPLACE --> [PLACEHOLDER — Hackathon 1 Name]
+                </h4>
+                <p class="achievement-card__date">
+                  <!-- ✏️ REPLACE --> [PLACEHOLDER — Date, e.g. March 2024]
+                </p>
+                <p>Participated and built a working project under time pressure.</p>
+                <a href="[PLACEHOLDER — verification link, e.g. Devfolio/event page]" target="_blank" rel="noopener noreferrer" class="inline-link">
+                  🔗 [PLACEHOLDER — Verification Link]
+                </a>
+              </div>
+            </div>
+
+            <!--
+              ✏️ HACKATHON 2 — Fill in name, date, and verification link.
+            -->
+            <div class="achievement-card">
+              <div class="achievement-card__icon" aria-hidden="true">🏅</div>
+              <div>
+                <h4>
+                  <!-- ✏️ REPLACE --> [PLACEHOLDER — Hackathon 2 Name]
+                </h4>
+                <p class="achievement-card__date">
+                  <!-- ✏️ REPLACE --> [PLACEHOLDER — Date, e.g. August 2024]
+                </p>
+                <p>Collaborated in a team to develop a solution during the event.</p>
+                <a href="[PLACEHOLDER — verification link]" target="_blank" rel="noopener noreferrer" class="inline-link">
+                  🔗 [PLACEHOLDER — Verification Link]
+                </a>
+              </div>
+            </div>
+
+            <!--
+              ✏️ ADD MORE ACHIEVEMENTS (certifications, competitions, etc.)
+              by copying the <div class="achievement-card">…</div> block above.
+            -->
+
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -1610,6 +1682,9 @@
                 </a>
               </div>
             </div>
+            <h3>LinkedIn</h3>
+            <p>Let's connect professionally</p>
+          </a>
 
             <!-- Direct Message Prompt Card -->
             <div class="card msg-box">
@@ -1626,7 +1701,20 @@
                 GitHub: <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" style="color:var(--icy-blue);">@shivanshipandey11</a>
               </div>
             </div>
-          </div>
+            <h3>GitHub</h3>
+            <p>@shivanshipandey11</p>
+          </a>
+
+          <!-- Email — ✏️ REPLACE the placeholder email -->
+          <a href="mailto:your.email@example.com" class="contact-card">
+            <div class="contact-card__icon" aria-hidden="true">📧</div>
+            <h3>Email</h3>
+            <p>
+              <!-- ✏️ REPLACE with your real email address (in BOTH the href above and here) -->
+              [PLACEHOLDER — your.email@example.com]
+            </p>
+          </a>
+
         </div>
       </div>
     </section>
@@ -1660,5 +1748,6 @@
     </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
