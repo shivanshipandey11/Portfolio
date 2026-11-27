@@ -303,29 +303,30 @@
     }
     .hero-intro {
       font-family: var(--font-mono);
-      font-size: 1.25rem;
-      font-weight: 500;
+      font-size: 1.35rem;
+      font-weight: 600;
       color: var(--lavender);
-      letter-spacing: 0.18em;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.75rem;
     }
     
     /* BIGGER NAME IN THE MIDDLE OF HOMEPAGE */
     .hero-name {
-      font-size: clamp(3.2rem, 8vw, 6.2rem);
+      font-size: clamp(4.2rem, 10.5vw, 8rem);
       font-weight: 800;
-      line-height: 1.05;
-      letter-spacing: -0.035em;
-      margin-bottom: 1.25rem;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.5rem;
       text-transform: uppercase;
+      word-break: break-word;
     }
     .name-gradient {
-      background: linear-gradient(135deg, #ffffff 0%, #d8b4fe 30%, #a78bfa 60%, #38bdf8 100%);
+      background: linear-gradient(135deg, #ffffff 0%, #e0c8ff 25%, #c084fc 50%, #818cf8 75%, #38bdf8 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       display: inline-block;
-      filter: drop-shadow(0 4px 32px rgba(167, 139, 250, 0.4));
+      filter: drop-shadow(0 8px 45px rgba(167, 139, 250, 0.5));
     }
 
     .hero-heading {
@@ -947,7 +948,7 @@
       .nav-links { display: none; } /* Mobile compact */
       .about-meta-grid { grid-template-columns: 1fr; }
       .hero { padding: 3rem 0 3.5rem; }
-      .hero-name { font-size: 2.75rem; }
+      .hero-name { font-size: clamp(3rem, 10vw, 4.5rem); }
       .timeline::before { left: 15px; }
       .timeline-dot { left: 6px; }
       .timeline-item { padding-left: 42px; }
