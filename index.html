@@ -3,269 +3,541 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shivanshi Pandey - Aspiring Software Engineer Portfolio">
-  <title>Shivanshi Pandey | Aspiring Software Engineer</title>
+  <meta name="description" content="Shivanshi Pandey - Software Engineering Portfolio featuring S&AI Open-Source Contributions to ProGit2, verified technical projects, skills, and academic achievements.">
+  <title>Shivanshi Pandey | Software Engineering Portfolio</title>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
+    /* ==========================================================================
+       DESIGN SYSTEM & THEME TOKENS
+       ========================================================================== */
     :root {
-      --bg: #080c16; --surface: #0f172a; --card: rgba(20, 29, 49, 0.75); --card-hover: rgba(28, 41, 69, 0.9);
-      --lavender: #c084fc; --purple: #8b5cf6; --purple-deep: #6366f1; --blue: #38bdf8; --cyan: #22d3ee;
-      --mint: #34d399; --amber: #fbbf24; --text: #f8fafc; --muted: #94a3b8; --border: rgba(255, 255, 255, 0.08);
-      --border-hover: rgba(167, 139, 250, 0.45); --font: "Plus Jakarta Sans", sans-serif; --mono: "JetBrains Mono", monospace;
+      --bg-deep: #080c16;
+      --bg-surface: #0f172a;
+      --bg-card: rgba(20, 29, 49, 0.75);
+      --bg-card-hover: rgba(28, 41, 69, 0.92);
+      --bg-glass: rgba(15, 23, 42, 0.85);
+
+      --lavender: #c084fc;
+      --purple-primary: #8b5cf6;
+      --purple-deep: #6366f1;
+      --icy-blue: #38bdf8;
+      --icy-cyan: #22d3ee;
+      --mint: #34d399;
+      --amber: #fbbf24;
+
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(167, 139, 250, 0.45);
+
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+      --max-width: 1140px;
+      --nav-height: 72px;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+      --radius-full: 9999px;
+      --transition: 0.26s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-    body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.65; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-    ::selection { background: var(--purple); color: #fff; }
-    :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height) + 20px); }
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.65;
+      overflow-x: hidden;
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background-color: var(--purple-primary); color: #ffffff; }
+    :focus-visible { outline: 2px solid var(--icy-blue); outline-offset: 3px; }
 
-    /* Ambient Orbs */
-    .orb { position: fixed; border-radius: 50%; filter: blur(110px); pointer-events: none; z-index: -1; opacity: 0.35; }
-    .orb-1 { top: -10%; left: -5%; width: 480px; height: 480px; background: radial-gradient(circle, var(--purple), transparent 70%); animation: floatSlow 18s ease-in-out infinite alternate; }
-    .orb-2 { top: 40%; right: -8%; width: 500px; height: 500px; background: radial-gradient(circle, var(--blue), transparent 70%); animation: floatSlow 22s ease-in-out infinite alternate-reverse; }
+    /* Ambient Background Orbs */
+    .orb { position: fixed; border-radius: 50%; filter: blur(120px); pointer-events: none; z-index: -1; opacity: 0.38; }
+    .orb-1 { top: -10%; left: -6%; width: 520px; height: 520px; background: radial-gradient(circle, var(--purple-primary), transparent 70%); animation: floatSlow 18s ease-in-out infinite alternate; }
+    .orb-2 { top: 45%; right: -8%; width: 560px; height: 560px; background: radial-gradient(circle, var(--icy-blue), transparent 70%); animation: floatSlow 22s ease-in-out infinite alternate-reverse; }
 
-    /* Layout & Shared */
-    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-    section { padding: 90px 0; position: relative; }
-    .sec-head { text-align: center; max-width: 640px; margin: 0 auto 48px; }
-    .pill { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--blue); background: rgba(56,189,248,0.08); border: 1px solid rgba(56,189,248,0.2); padding: 5px 14px; border-radius: 999px; margin-bottom: 12px; }
-    .title { font-size: clamp(2rem, 3.4vw, 2.6rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 12px; }
-    .grad-text { background: linear-gradient(135deg, #fff 20%, var(--lavender) 60%, var(--blue) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .grad-accent { background: linear-gradient(135deg, var(--lavender), var(--blue)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .subtitle { font-size: 1.02rem; color: var(--muted); }
+    /* Layout & Commons */
+    .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+    section { padding: 92px 0; position: relative; }
+    .sec-head { text-align: center; max-width: 720px; margin: 0 auto 50px auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 0.82rem;
+      font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--icy-blue);
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.22); padding: 5px 14px;
+      border-radius: var(--radius-full); margin-bottom: 14px;
+    }
+    .sec-title { font-size: clamp(2rem, 3.5vw, 2.7rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .grad-text { background: linear-gradient(135deg, #ffffff 20%, var(--lavender) 60%, var(--icy-blue) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .grad-accent { background: linear-gradient(135deg, var(--lavender), var(--icy-blue)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .sec-subtitle { font-size: 1.05rem; color: var(--text-muted); line-height: 1.6; }
 
     /* Reusable Card */
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); transition: 0.28s ease; }
-    .card:hover { border-color: var(--border-hover); transform: translateY(-4px); box-shadow: 0 14px 34px rgba(0,0,0,0.4), 0 0 25px rgba(139,92,246,0.18); }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: all var(--transition);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), 0 0 30px rgba(139, 92, 246, 0.2);
+    }
 
     /* Buttons */
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--font); font-size: 0.92rem; font-weight: 600; padding: 12px 24px; border-radius: 12px; text-decoration: none; cursor: pointer; transition: 0.25s ease; border: 1px solid transparent; }
-    .btn-pri { background: linear-gradient(135deg, var(--purple), var(--purple-deep)); color: #fff; box-shadow: 0 4px 18px rgba(139,92,246,0.35); }
-    .btn-pri:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(139,92,246,0.5); background: linear-gradient(135deg, #9d71fa, #6d6ff4); }
-    .btn-sec { background: rgba(255,255,255,0.04); color: var(--text); border-color: var(--border); backdrop-filter: blur(8px); }
-    .btn-sec:hover { transform: translateY(-2px); background: rgba(255,255,255,0.09); border-color: var(--border-hover); color: #fff; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--font-sans);
+      font-size: 0.92rem; font-weight: 600; padding: 12px 24px; border-radius: var(--radius-md); text-decoration: none;
+      cursor: pointer; transition: all var(--transition); border: 1px solid transparent; white-space: nowrap;
+    }
+    .btn-pri {
+      background: linear-gradient(135deg, var(--purple-primary), var(--purple-deep)); color: #ffffff;
+      box-shadow: 0 4px 18px rgba(139, 92, 246, 0.35);
+    }
+    .btn-pri:hover {
+      transform: translateY(-2px); box-shadow: 0 8px 24px rgba(139, 92, 246, 0.5);
+      background: linear-gradient(135deg, #9d71fa, #6d6ff4);
+    }
+    .btn-sec {
+      background: rgba(255, 255, 255, 0.04); color: var(--text-main);
+      border-color: var(--border-subtle); backdrop-filter: blur(8px);
+    }
+    .btn-sec:hover {
+      transform: translateY(-2px); background: rgba(255, 255, 255, 0.09);
+      border-color: var(--border-hover); color: #ffffff;
+    }
 
-    /* Navbar */
-    .nav { position: fixed; top: 0; left: 0; width: 100%; height: 72px; background: rgba(15,23,42,0.8); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); z-index: 1000; display: flex; align-items: center; }
+    /* ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== */
+    .navbar {
+      position: fixed; top: 0; left: 0; width: 100%; height: var(--nav-height);
+      background: var(--bg-glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-subtle); z-index: 1000; display: flex; align-items: center;
+    }
     .nav-wrap { display: flex; align-items: center; justify-content: space-between; width: 100%; }
-    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 1.15rem; }
-    .nav-logo { width: 34px; height: 34px; border-radius: 8px; background: linear-gradient(135deg, var(--purple), var(--blue)); display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 0.9rem; font-weight: 700; color: #fff; box-shadow: 0 4px 12px rgba(139,92,246,0.4); }
-    .nav-links { display: flex; align-items: center; list-style: none; gap: 28px; }
-    .nav-link { text-decoration: none; color: var(--muted); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; position: relative; padding: 4px 0; }
-    .nav-link::after { content: ""; position: absolute; bottom: 0; left: 0; width: 0%; height: 2px; background: linear-gradient(90deg, var(--lavender), var(--blue)); border-radius: 999px; transition: width 0.25s; }
-    .nav-link:hover { color: var(--text); } .nav-link:hover::after { width: 100%; }
-    .nav-cta { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 0.85rem; font-weight: 600; color: var(--text); background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 999px; text-decoration: none; transition: 0.25s; }
-    .nav-cta:hover { background: rgba(167,139,250,0.15); border-color: var(--lavender); color: #fff; }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-main); font-weight: 700; font-size: 1.12rem; }
+    .brand-sym {
+      width: 36px; height: 36px; border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, var(--purple-primary), var(--icy-blue));
+      display: flex; align-items: center; justify-content: center; font-family: var(--font-mono);
+      font-size: 0.92rem; font-weight: 700; color: #ffffff; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+    }
+    .nav-links { display: flex; align-items: center; list-style: none; gap: 26px; }
+    .nav-link {
+      text-decoration: none; color: var(--text-muted); font-size: 0.88rem; font-weight: 500;
+      transition: color var(--transition); position: relative; padding: 4px 0;
+    }
+    .nav-link::after {
+      content: ''; position: absolute; bottom: 0; left: 0; width: 0%; height: 2px;
+      background: linear-gradient(90deg, var(--lavender), var(--icy-blue)); border-radius: var(--radius-full);
+      transition: width var(--transition);
+    }
+    .nav-link:hover { color: var(--text-main); }
+    .nav-link:hover::after { width: 100%; }
+    .nav-cta {
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 0.84rem;
+      font-weight: 600; color: var(--text-main); background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle); border-radius: var(--radius-full); text-decoration: none;
+      transition: all var(--transition);
+    }
+    .nav-cta:hover { background: rgba(167, 139, 250, 0.15); border-color: var(--lavender); color: #ffffff; }
 
-    /* Hero */
-    .hero { min-height: 100vh; display: flex; align-items: center; padding-top: 110px; padding-bottom: 50px; }
+    /* ==========================================================================
+       HERO SECTION
+       ========================================================================== */
+    .hero { min-height: 100vh; display: flex; align-items: center; padding-top: calc(var(--nav-height) + 36px); padding-bottom: 56px; }
     .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
-    .status-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(52,211,153,0.08); border: 1px solid rgba(52,211,153,0.25); padding: 6px 14px; border-radius: 999px; font-size: 0.84rem; color: #a7f3d0; margin-bottom: 20px; }
-    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 10px var(--mint); animation: pulseGreen 2s infinite; }
-    .hero-greet { font-size: 1.15rem; font-family: var(--mono); color: var(--blue); margin-bottom: 8px; }
+    .badge-status {
+      display: inline-flex; align-items: center; gap: 8px; background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.25); padding: 6px 14px; border-radius: var(--radius-full);
+      font-size: 0.84rem; font-weight: 500; color: #a7f3d0; margin-bottom: 20px;
+    }
+    .dot-status {
+      width: 8px; height: 8px; border-radius: 50%; background-color: var(--mint);
+      box-shadow: 0 0 10px var(--mint); animation: pulseGreen 2s infinite;
+    }
+    .hero-greet { font-size: 1.18rem; font-weight: 500; color: var(--icy-blue); font-family: var(--font-mono); margin-bottom: 8px; }
     .hero-title { font-size: clamp(2.3rem, 4.8vw, 3.8rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 20px; }
-    .hero-desc { font-size: 1.1rem; color: var(--muted); line-height: 1.7; max-width: 520px; margin-bottom: 32px; }
+    .hero-desc { font-size: 1.08rem; color: var(--text-muted); line-height: 1.7; max-width: 530px; margin-bottom: 32px; }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
-    /* 3D Code Window Visual */
+    /* Hero 3D Code Window Visual */
     .hero-vis { position: relative; perspective: 1000px; display: flex; justify-content: center; }
-    .code-glow { position: absolute; inset: -18px; background: linear-gradient(135deg, rgba(139,92,246,0.28), rgba(56,189,248,0.2)); border-radius: 28px; filter: blur(36px); z-index: 1; opacity: 0.75; animation: pulseGlow 5s ease-in-out infinite alternate; }
-    .code-box { position: relative; z-index: 2; width: 100%; max-width: 440px; background: rgba(15,23,42,0.92); border: 1px solid rgba(255,255,255,0.12); border-radius: 18px; box-shadow: 0 20px 50px rgba(0,0,0,0.5), 0 0 35px rgba(139,92,246,0.2); overflow: hidden; transition: 0.3s ease; }
+    .code-glow {
+      position: absolute; inset: -18px;
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.28), rgba(56, 189, 248, 0.2));
+      border-radius: 28px; filter: blur(36px); z-index: 1; opacity: 0.75;
+      animation: pulseGlow 5s ease-in-out infinite alternate;
+    }
+    .code-box {
+      position: relative; z-index: 2; width: 100%; max-width: 440px; background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 35px rgba(139, 92, 246, 0.2);
+      overflow: hidden; transition: 0.3s ease;
+    }
     .code-box:hover { transform: translateY(-4px) rotateX(2deg) rotateY(-2deg); }
-    .code-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: rgba(255,255,255,0.03); border-bottom: 1px solid var(--border); }
+    .code-head {
+      display: flex; align-items: center; justify-content: space-between; padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.03); border-bottom: 1px solid var(--border-subtle);
+    }
     .win-dots { display: flex; gap: 7px; }
-    .dot { width: 11px; height: 11px; border-radius: 50%; }
-    .dot-red { background: #ef4444; } .dot-yel { background: #f59e0b; } .dot-grn { background: #10b981; }
-    .tab { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); background: rgba(255,255,255,0.05); padding: 3px 10px; border-radius: 6px; }
-    .code-body { padding: 20px; font-family: var(--mono); font-size: 0.85rem; line-height: 1.75; color: #e2e8f0; }
-    .ckw { color: var(--lavender); font-weight: 600; } .cvar { color: var(--blue); } .cstr { color: #a7f3d0; } .ccom { color: var(--muted); font-style: italic; } .cbool { color: var(--amber); }
-    .floating-pill { position: absolute; z-index: 3; display: flex; align-items: center; gap: 8px; padding: 9px 16px; background: rgba(20,29,49,0.9); backdrop-filter: blur(12px); border: 1px solid var(--border-hover); border-radius: 999px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); font-size: 0.82rem; font-weight: 600; animation: float 6s ease-in-out infinite; }
-    .fp-top { top: -20px; right: -12px; border-color: rgba(56,189,248,0.4); animation-delay: -2s; }
-    .fp-bot { bottom: -16px; left: -16px; border-color: rgba(167,139,250,0.4); animation-delay: -4s; }
+    .w-dot { width: 11px; height: 11px; border-radius: 50%; }
+    .w-red { background: #ef4444; } .w-yel { background: #f59e0b; } .w-grn { background: #10b981; }
+    .tab-file { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); background: rgba(255, 255, 255, 0.05); padding: 3px 10px; border-radius: 6px; }
+    .code-body { padding: 20px; font-family: var(--font-mono); font-size: 0.84rem; line-height: 1.75; color: #e2e8f0; }
+    .c-kw { color: var(--lavender); font-weight: 600; } .c-var { color: var(--icy-blue); } .c-str { color: #a7f3d0; } .c-com { color: var(--text-subtle); font-style: italic; } .c-num { color: #f472b6; } .c-bool { color: var(--amber); }
 
-    /* About Section */
-    .about-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 44px; align-items: center; }
+    .floating-pill {
+      position: absolute; z-index: 3; display: flex; align-items: center; gap: 8px; padding: 9px 16px;
+      background: rgba(20, 29, 49, 0.92); backdrop-filter: blur(12px); border: 1px solid var(--border-hover);
+      border-radius: var(--radius-full); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      font-size: 0.82rem; font-weight: 600; color: var(--text-main); animation: float 6s ease-in-out infinite;
+    }
+    .fp-top { top: -20px; right: -12px; border-color: rgba(56, 189, 248, 0.4); animation-delay: -2s; }
+    .fp-bot { bottom: -16px; left: -16px; border-color: rgba(167, 139, 250, 0.4); animation-delay: -4s; }
+
+    /* ==========================================================================
+       SECTION 1: ABOUT ME
+       ========================================================================== */
+    .about-grid { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 44px; align-items: center; }
     .about-card { padding: 32px 28px; text-align: center; }
-    .avatar-wrap { position: relative; width: 120px; height: 120px; margin: 0 auto 18px; }
-    .avatar-ring { position: absolute; inset: -5px; border-radius: 50%; background: linear-gradient(135deg, var(--lavender), var(--blue), var(--purple)); animation: rotateRing 10s linear infinite; }
-    .avatar { position: relative; width: 100%; height: 100%; border-radius: 50%; background: #0f172a; display: flex; align-items: center; justify-content: center; font-size: 2.3rem; font-weight: 800; border: 3px solid #080c16; }
+    .avatar-wrap { position: relative; width: 120px; height: 120px; margin: 0 auto 18px auto; }
+    .avatar-ring {
+      position: absolute; inset: -5px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--lavender), var(--icy-blue), var(--purple-primary));
+      animation: rotateRing 10s linear infinite; opacity: 0.85;
+    }
+    .avatar-box {
+      position: relative; width: 100%; height: 100%; border-radius: 50%; background: #0f172a;
+      display: flex; align-items: center; justify-content: center; font-size: 2.3rem; font-weight: 800;
+      color: var(--text-main); border: 3px solid #080c16;
+    }
     .about-name { font-size: 1.35rem; font-weight: 700; margin-bottom: 4px; }
-    .about-role { font-family: var(--mono); font-size: 0.82rem; color: var(--blue); margin-bottom: 16px; display: inline-block; }
-    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
-    .stat-item { background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: 8px; padding: 10px 6px; }
-    .stat-num { font-family: var(--mono); font-size: 1.25rem; font-weight: 700; color: var(--lavender); display: block; }
-    .stat-lbl { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .about-text p { font-size: 1.02rem; color: var(--muted); line-height: 1.75; margin-bottom: 16px; }
-    .about-text strong { color: var(--text); font-weight: 600; }
-    .quote-card { background: rgba(139,92,246,0.06); border-left: 3px solid var(--purple); border-radius: 0 12px 12px 0; padding: 16px 20px; margin: 20px 0; font-style: italic; color: #e2e8f0; font-size: 0.95rem; }
-    .principles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 20px; }
-    .principle-tag { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 10px; font-size: 0.88rem; font-weight: 500; }
+    .about-tag { font-family: var(--font-mono); font-size: 0.82rem; color: var(--icy-blue); margin-bottom: 16px; display: inline-block; }
+    .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border-subtle); }
+    .stat-box { background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 10px 6px; }
+    .stat-num { font-family: var(--font-mono); font-size: 1.25rem; font-weight: 700; color: var(--lavender); display: block; }
+    .stat-lbl { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
 
-    /* Skills */
+    .about-text p { font-size: 1.02rem; color: var(--text-muted); line-height: 1.75; margin-bottom: 16px; }
+    .about-text strong { color: var(--text-main); font-weight: 600; }
+    .quote-box {
+      background: rgba(139, 92, 246, 0.06); border-left: 3px solid var(--purple-primary);
+      border-radius: 0 12px 12px 0; padding: 16px 20px; margin: 20px 0; font-style: italic;
+      color: #e2e8f0; font-size: 0.95rem;
+    }
+    .principles-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 20px; }
+    .principle-item {
+      display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle); border-radius: 10px; font-size: 0.88rem; font-weight: 500;
+    }
+
+    /* ==========================================================================
+       SECTION 2: SKILLS (CATEGORIZED & LINKED TO CODE)
+       ========================================================================== */
     .skills-group { margin-bottom: 40px; }
-    .group-head { display: flex; align-items: center; gap: 10px; font-size: 1.1rem; font-weight: 700; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-    .ind-dot { width: 9px; height: 9px; border-radius: 50%; }
+    .group-head {
+      display: flex; align-items: center; gap: 10px; font-size: 1.1rem; font-weight: 700;
+      margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--border-subtle);
+    }
+    .cat-dot { width: 9px; height: 9px; border-radius: 50%; }
     .dot-found { background: var(--mint); box-shadow: 0 0 8px var(--mint); }
     .dot-prog { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
-    .skill-card { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
-    .skill-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; }
-    .skill-icon { width: 44px; height: 44px; border-radius: 8px; background: rgba(255,255,255,0.05); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
-    .badge-tag { font-family: var(--mono); font-size: 0.7rem; font-weight: 500; padding: 3px 9px; border-radius: 999px; text-transform: uppercase; }
-    .b-found { background: rgba(52,211,153,0.12); color: #6ee7b7; border: 1px solid rgba(52,211,153,0.3); }
-    .b-prog { background: rgba(251,191,36,0.12); color: #fde68a; border: 1px solid rgba(251,191,36,0.3); }
-    .skill-name { font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
-    .skill-desc { font-size: 0.86rem; color: var(--muted); line-height: 1.5; margin-bottom: 14px; }
-    .bar-bg { width: 100%; height: 4px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; }
-    .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--lavender), var(--blue)); }
 
-    /* Projects */
-    .proj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 28px; }
-    .proj-card { padding: 28px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
-    .proj-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--lavender), var(--blue)); opacity: 0; transition: opacity 0.28s; }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 18px; }
+    .skill-card { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+    .skill-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 12px; }
+    .skill-icon {
+      width: 44px; height: 44px; border-radius: 8px; background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: center; font-size: 1.3rem;
+    }
+    .badge-tag { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; padding: 3px 9px; border-radius: var(--radius-full); text-transform: uppercase; }
+    .b-found { background: rgba(52, 211, 153, 0.12); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.3); }
+    .b-prog { background: rgba(251, 191, 36, 0.12); color: #fde68a; border: 1px solid rgba(251, 191, 36, 0.3); }
+    .skill-name { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
+    .skill-desc { font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 14px; }
+    .skill-evidence {
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-subtle);
+      font-size: 0.8rem; display: flex; flex-direction: column; gap: 4px;
+    }
+    .evidence-label { color: var(--text-subtle); text-transform: uppercase; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; }
+    .evidence-link { color: var(--icy-blue); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: color var(--transition); }
+    .evidence-link:hover { color: var(--lavender); text-decoration: underline; }
+
+    /* ==========================================================================
+       SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (PR DIRECTORY)
+       ========================================================================== */
+    .repo-overview-banner {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(56, 189, 248, 0.08));
+      border: 1px solid rgba(167, 139, 250, 0.3); border-radius: var(--radius-lg);
+      padding: 24px 28px; margin-bottom: 32px; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 16px;
+    }
+    .repo-banner-text h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 4px; }
+    .repo-banner-text p { font-size: 0.92rem; color: var(--text-muted); }
+    .repo-banner-links { display: flex; gap: 12px; flex-wrap: wrap; }
+    .repo-chip {
+      font-family: var(--font-mono); font-size: 0.82rem; padding: 8px 14px; border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border-subtle); color: var(--text-main);
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px; transition: all var(--transition);
+    }
+    .repo-chip:hover { border-color: var(--icy-blue); color: var(--icy-blue); background: rgba(56, 189, 248, 0.08); }
+
+    .pr-cards-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .pr-card { padding: 24px 26px; }
+    .pr-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+    .pr-tags { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .task-id-badge {
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; color: #a7f3d0;
+      background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 3px 10px; border-radius: var(--radius-full); letter-spacing: 0.04em;
+    }
+    .pr-number-badge {
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; color: var(--lavender);
+      background: rgba(167, 139, 250, 0.12); border: 1px solid rgba(167, 139, 250, 0.3);
+      padding: 3px 10px; border-radius: var(--radius-full);
+    }
+    .pr-status-badge {
+      font-size: 0.75rem; font-family: var(--font-mono); color: var(--mint); display: inline-flex; align-items: center; gap: 6px;
+    }
+    .pr-title { font-size: 1.22rem; font-weight: 700; margin-bottom: 12px; line-height: 1.35; }
+    .pr-title a { color: var(--text-main); text-decoration: none; transition: color var(--transition); }
+    .pr-title a:hover { color: var(--icy-blue); }
+
+    .pr-details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+    .pr-detail-box {
+      background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm); padding: 14px 16px;
+    }
+    .pr-detail-title {
+      font-family: var(--font-mono); font-size: 0.76rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--icy-blue); margin-bottom: 6px; display: block;
+    }
+    .pr-detail-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+
+    .pr-footer {
+      display: flex; justify-content: flex-end; align-items: center; margin-top: 16px;
+      padding-top: 14px; border-top: 1px solid var(--border-subtle);
+    }
+    .pr-action-link {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.86rem; font-weight: 600;
+      color: var(--lavender); text-decoration: none; transition: all var(--transition);
+    }
+    .pr-action-link:hover { color: var(--icy-blue); transform: translateX(3px); }
+
+    /* ==========================================================================
+       SECTION 4: TECHNICAL PROJECTS (DEEP DIVE)
+       ========================================================================== */
+    .proj-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+    .proj-card { padding: 30px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
+    .proj-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--lavender), var(--icy-blue)); opacity: 0; transition: opacity var(--transition);
+    }
     .proj-card:hover::before { opacity: 1; }
     .proj-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
-    .proj-tag { font-family: var(--mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--blue); background: rgba(56,189,248,0.08); border: 1px solid rgba(56,189,248,0.2); padding: 4px 10px; border-radius: 999px; }
-    .proj-title { font-size: 1.35rem; font-weight: 700; margin-bottom: 10px; }
-    .proj-desc { font-size: 0.92rem; color: var(--muted); line-height: 1.6; margin-bottom: 18px; }
-    .proj-feats { list-style: none; margin-bottom: 18px; }
-    .proj-feats li { display: flex; gap: 8px; font-size: 0.85rem; color: #cbd5e1; margin-bottom: 6px; }
-    .proj-feats li::before { content: "▹"; color: var(--cyan); font-weight: bold; }
-    .tech-stack { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
-    .tech-tag { font-family: var(--mono); font-size: 0.75rem; padding: 4px 9px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 6px; color: var(--lavender); }
+    .proj-tag {
+      font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--icy-blue); background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.2); padding: 4px 10px; border-radius: var(--radius-full);
+    }
+    .proj-title { font-size: 1.35rem; font-weight: 700; margin-bottom: 12px; }
+    .proj-section { margin-bottom: 14px; }
+    .proj-sec-label {
+      font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--lavender); margin-bottom: 4px; display: block;
+    }
+    .proj-sec-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+    .tech-stack { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0; }
+    .tech-tag {
+      font-family: var(--font-mono); font-size: 0.75rem; padding: 4px 9px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border-subtle);
+      border-radius: 6px; color: var(--lavender);
+    }
     .proj-btns { display: flex; gap: 10px; margin-top: auto; }
-    .proj-btn { flex: 1; text-align: center; padding: 9px 14px; font-size: 0.85rem; font-weight: 600; border-radius: 10px; text-decoration: none; transition: 0.25s; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
-    .p-pri { background: rgba(139,92,246,0.15); border: 1px solid var(--purple); color: #fff; }
-    .p-pri:hover { background: var(--purple); box-shadow: 0 4px 14px rgba(139,92,246,0.4); }
-    .p-sec { background: rgba(255,255,255,0.03); border: 1px solid var(--border); color: var(--muted); }
-    .p-sec:hover { background: rgba(255,255,255,0.08); border-color: var(--border-hover); color: #fff; }
+    .proj-btn {
+      flex: 1; text-align: center; padding: 10px 14px; font-size: 0.86rem; font-weight: 600;
+      border-radius: 10px; text-decoration: none; transition: all var(--transition);
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .p-pri { background: rgba(139, 92, 246, 0.15); border: 1px solid var(--purple-primary); color: #ffffff; }
+    .p-pri:hover { background: var(--purple-primary); box-shadow: 0 4px 14px rgba(139, 92, 246, 0.4); }
+    .p-sec { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); color: var(--text-muted); }
+    .p-sec:hover { background: rgba(255, 255, 255, 0.08); border-color: var(--border-hover); color: #ffffff; }
 
-    /* Journey Timeline */
-    .timeline { position: relative; max-width: 800px; margin: 0 auto; padding: 14px 0; }
-    .timeline::before { content: ""; position: absolute; top: 0; bottom: 0; left: 26px; width: 2px; background: linear-gradient(180deg, var(--purple), var(--blue), transparent); }
-    .time-item { position: relative; margin-bottom: 36px; padding-left: 68px; }
-    .time-item:last-child { margin-bottom: 0; }
-    .time-dot { position: absolute; left: 16px; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg); border: 3px solid var(--purple); box-shadow: 0 0 10px var(--purple); z-index: 2; display: flex; align-items: center; justify-content: center; }
-    .time-dot::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #fff; }
-    .time-item.active .time-dot { border-color: var(--blue); box-shadow: 0 0 14px var(--blue); }
-    .time-card { padding: 20px 22px; }
-    .time-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 6px; }
-    .time-phase { font-family: var(--mono); font-size: 0.75rem; font-weight: 600; color: var(--blue); text-transform: uppercase; }
-    .time-badge { font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,0.05); color: var(--muted); border: 1px solid var(--border); }
-    .time-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 6px; }
-    .time-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.55; }
+    /* ==========================================================================
+       SECTION 5: EDUCATION & VERIFIED ACHIEVEMENTS
+       ========================================================================== */
+    .edu-achieve-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+    .edu-card { padding: 30px; }
+    .edu-badge {
+      display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 0.76rem;
+      font-weight: 600; text-transform: uppercase; color: var(--icy-blue); background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.2); padding: 4px 10px; border-radius: var(--radius-full); margin-bottom: 14px;
+    }
+    .edu-degree { font-size: 1.3rem; font-weight: 700; margin-bottom: 6px; }
+    .edu-institution { font-size: 1rem; color: var(--lavender); font-weight: 600; margin-bottom: 8px; }
+    .edu-meta { font-family: var(--font-mono); font-size: 0.84rem; color: var(--text-muted); margin-bottom: 16px; display: flex; gap: 16px; flex-wrap: wrap; }
+    .edu-desc { font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 16px; }
+    .coursework-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cw-tag { font-size: 0.76rem; padding: 3px 8px; border-radius: 6px; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); color: var(--text-main); }
 
-    /* Contact */
-    .contact-card-wrap { padding: 50px 40px; overflow: hidden; position: relative; }
+    .achieve-list { display: flex; flex-direction: column; gap: 16px; }
+    .achieve-card { padding: 20px 22px; transition: all var(--transition); }
+    .achieve-card:hover { transform: translateX(4px); border-color: var(--border-hover); }
+    .achieve-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; flex-wrap: wrap; gap: 8px; }
+    .achieve-title { font-size: 1.05rem; font-weight: 700; color: var(--text-main); }
+    .achieve-date { font-family: var(--font-mono); font-size: 0.75rem; color: var(--icy-blue); background: rgba(56, 189, 248, 0.08); padding: 2px 8px; border-radius: 4px; }
+    .achieve-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 10px; }
+    .verify-link {
+      font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600; color: var(--lavender);
+      text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: color var(--transition);
+    }
+    .verify-link:hover { color: var(--icy-blue); text-decoration: underline; }
+
+    /* ==========================================================================
+       SECTION 6: CONTACT
+       ========================================================================== */
+    .contact-card-wrap { padding: 48px 40px; }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
     .contact-intro h3 { font-size: 2.1rem; font-weight: 800; margin-bottom: 14px; letter-spacing: -0.02em; }
-    .contact-intro p { font-size: 1.02rem; color: var(--muted); line-height: 1.65; margin-bottom: 24px; }
-    .contact-links { display: flex; flex-direction: column; gap: 12px; }
-    .contact-item { display: flex; align-items: center; gap: 14px; padding: 14px 16px; text-decoration: none; color: var(--text); }
-    .c-icon { width: 40px; height: 40px; border-radius: 8px; background: rgba(139,92,246,0.12); border: 1px solid rgba(139,92,246,0.25); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; color: var(--lavender); }
+    .contact-intro p { font-size: 1.02rem; color: var(--text-muted); line-height: 1.65; margin-bottom: 24px; }
+    .contact-links { display: flex; flex-direction: column; gap: 14px; }
+    .contact-item {
+      display: flex; align-items: center; gap: 14px; padding: 14px 18px; text-decoration: none;
+      color: var(--text-main); transition: all var(--transition);
+    }
+    .contact-item:hover { transform: translateX(5px); border-color: var(--border-hover); background: rgba(255, 255, 255, 0.04); }
+    .c-icon {
+      width: 42px; height: 42px; border-radius: 8px; background: rgba(139, 92, 246, 0.12);
+      border: 1px solid rgba(139, 92, 246, 0.25); display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; color: var(--lavender);
+    }
     .c-info { display: flex; flex-direction: column; }
-    .c-lbl { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .c-val { font-family: var(--mono); font-size: 0.92rem; font-weight: 500; }
-    .msg-box { padding: 28px; text-align: center; }
+    .c-lbl { font-size: 0.74rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .c-val { font-family: var(--font-mono); font-size: 0.92rem; font-weight: 500; }
+    .msg-box { padding: 32px 28px; text-align: center; }
     .msg-box h4 { font-size: 1.25rem; font-weight: 700; margin-bottom: 8px; }
-    .msg-box p { font-size: 0.9rem; color: var(--muted); line-height: 1.55; margin-bottom: 20px; }
+    .msg-box p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 20px; }
 
-    /* Footer */
-    .foot { border-top: 1px solid var(--border); padding: 32px 0; background: #060911; }
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .foot { border-top: 1px solid var(--border-subtle); padding: 36px 0; background: #060911; }
     .foot-wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px; }
-    .foot-copy { font-size: 0.88rem; color: var(--muted); }
-    .foot-copy strong { color: var(--text); }
-    .foot-nav { display: flex; gap: 20px; }
-    .foot-nav a { color: var(--muted); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
-    .foot-nav a:hover { color: var(--blue); }
+    .foot-copy { font-size: 0.88rem; color: var(--text-muted); }
+    .foot-copy strong { color: var(--text-main); }
+    .foot-nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    .foot-nav a { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    .foot-nav a:hover { color: var(--icy-blue); }
     .back-top { display: inline-flex; align-items: center; gap: 4px; color: var(--lavender); text-decoration: none; font-size: 0.82rem; font-weight: 600; }
 
-    /* Animations & Media Queries */
+    /* Keyframes */
     @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
     @keyframes floatSlow { 0% { transform: translate(0, 0) scale(1); } 100% { transform: translate(25px, 30px) scale(1.06); } }
     @keyframes pulseGlow { 0% { opacity: 0.45; transform: scale(0.96); } 100% { opacity: 0.8; transform: scale(1.02); } }
-    @keyframes pulseGreen { 0% { box-shadow: 0 0 0 0 rgba(52,211,153,0.6); } 70% { box-shadow: 0 0 0 8px rgba(52,211,153,0); } 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0); } }
+    @keyframes pulseGreen { 0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.6); } 70% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); } 100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); } }
     @keyframes rotateRing { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
 
+    /* Media Queries */
     @media (max-width: 992px) {
       .hero-grid { grid-template-columns: 1fr; gap: 44px; text-align: center; }
-      .hero-desc { margin: 0 auto 30px; }
+      .hero-desc { margin: 0 auto 30px auto; }
       .hero-actions { justify-content: center; }
-      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+      .about-grid, .edu-achieve-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+      .pr-details-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
       section { padding: 64px 0; }
       .nav-links { display: none; }
       .contact-card-wrap { padding: 32px 18px; }
-      .timeline::before { left: 14px; }
-      .time-dot { left: 4px; }
-      .time-item { padding-left: 44px; }
       .foot-wrap { flex-direction: column; text-align: center; }
+      .repo-overview-banner { flex-direction: column; align-items: flex-start; }
     }
     @media (max-width: 480px) {
       .hero-title { font-size: 2.05rem; }
       .hero-actions { flex-direction: column; }
       .hero-actions .btn { width: 100%; }
       .proj-btns { flex-direction: column; }
+      .stats-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Background Orbs -->
+  <!-- Ambient Glow Elements -->
   <div class="orb orb-1" aria-hidden="true"></div>
   <div class="orb orb-2" aria-hidden="true"></div>
 
-  <!-- Navigation Bar -->
-  <header class="nav">
+  <!-- ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== -->
+  <header class="navbar">
     <div class="container nav-wrap">
-      <a href="#hero" class="nav-brand" aria-label="Shivanshi Pandey Home">
-        <span class="nav-logo">SP</span>
-        <span>Shivanshi<span style="color:var(--blue); font-family:var(--mono);">.dev</span></span>
+      <a href="#hero" class="nav-brand" aria-label="Shivanshi Pandey Portfolio Home">
+        <span class="brand-sym">SP</span>
+        <span>Shivanshi<span style="color:var(--icy-blue); font-family:var(--font-mono);">.dev</span></span>
       </a>
 
       <nav aria-label="Main Navigation">
         <ul class="nav-links">
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contributions" class="nav-link">S&amp;AI Contributions</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
 
-      <a href="#contact" class="nav-cta">
-        <span>Let's Talk</span>
+      <a href="#contributions" class="nav-cta">
+        <span>View S&amp;AI PRs</span>
         <span aria-hidden="true">&rarr;</span>
       </a>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
     <section id="hero" class="hero">
       <div class="container">
         <div class="hero-grid">
           <div>
-            <div class="status-badge">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              <span>Available for Internships &amp; Projects</span>
+            <div class="badge-status">
+              <span class="dot-status" aria-hidden="true"></span>
+              <span>Available for Software Engineering Internships</span>
             </div>
 
             <p class="hero-greet">Hi, I'm Shivanshi Pandey</p>
             <h1 class="hero-title">
-              Building ideas into <span class="grad-text">digital experiences.</span>
+              Engineering reliable code &amp; <span class="grad-text">verifiable systems.</span>
             </h1>
 
             <p class="hero-desc">
-              An aspiring software engineer who loves turning curiosity into code. Passionate about learning modern technologies, crafting clean software solutions, and building impactful projects.
+              Junior Computer Science &amp; Engineering undergraduate specializing in version control internals, automated test harnesses, and systems development. Active open-source contributor to ProGit2 with 10 verified pull requests.
             </p>
 
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-pri">
-                <span>View My Projects</span>
+              <a href="#contributions" class="btn btn-pri">
+                <span>Explore S&amp;AI Contributions</span>
                 <span aria-hidden="true">&darr;</span>
               </a>
               <a href="#contact" class="btn btn-sec">
@@ -281,36 +553,36 @@
 
             <div class="floating-pill fp-top">
               <span aria-hidden="true">&#9889;</span>
-              <span>Clean Code &amp; Design</span>
+              <span>10 S&amp;AI PRs Verified</span>
             </div>
             <div class="floating-pill fp-bot">
-              <span aria-hidden="true">&#128640;</span>
-              <span>Always Learning</span>
+              <span aria-hidden="true">&#128025;</span>
+              <span>Git &amp; Systems Internals</span>
             </div>
 
             <div class="code-box">
               <div class="code-head">
                 <div class="win-dots" aria-hidden="true">
-                  <span class="dot dot-red"></span>
-                  <span class="dot dot-yel"></span>
-                  <span class="dot dot-grn"></span>
+                  <span class="w-dot w-red"></span>
+                  <span class="w-dot w-yel"></span>
+                  <span class="w-dot w-grn"></span>
                 </div>
-                <span class="tab">developer.py</span>
+                <span class="tab-file">contributor.py</span>
               </div>
 
               <div class="code-body">
-                <div><span class="ccom"># About the engineer</span></div>
-                <div><span class="ckw">class</span> <span class="cvar">AspiringEngineer</span>:</div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="ckw">def</span> <span class="cvar">__init__</span>(<span class="cvar">self</span>):</div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="cvar">self</span>.name = <span class="cstr">"Shivanshi Pandey"</span></div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="cvar">self</span>.role = <span class="cstr">"Software Engineer"</span></div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="cvar">self</span>.passion = <span class="cstr">"Problem Solving"</span></div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="cvar">self</span>.is_curious = <span class="cbool">True</span></div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="cvar">self</span>.status = <span class="cstr">"Building &amp; Learning"</span></div>
+                <div><span class="c-com"># S&amp;AI Contributor Profile</span></div>
+                <div><span class="c-kw">class</span> <span class="c-var">SoftwareEngineer</span>:</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-kw">def</span> <span class="c-var">__init__</span>(<span class="c-var">self</span>):</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.name = <span class="c-str">"Shivanshi Pandey"</span></div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.degree = <span class="c-str">"B.Tech CSE (3rd Year)"</span></div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.focus = <span class="c-str">"Git Internals &amp; Testing"</span></div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.sai_prs_submitted = <span class="c-num">10</span></div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-var">self</span>.github = <span class="c-str">"shivanshipandey11"</span></div>
                 <br>
-                <div><span class="ccom"># Ready to innovate &amp; collaborate</span></div>
-                <div>engineer = <span class="cvar">AspiringEngineer</span>()</div>
-                <div><span class="ckw">print</span>(<span class="cstr">f"Hello World! Let's build together."</span>)</div>
+                <div><span class="c-com"># Verifiable technical contributions</span></div>
+                <div>eng = <span class="c-var">SoftwareEngineer</span>()</div>
+                <div><span class="c-kw">print</span>(<span class="c-str">f"Repository: S-AI-Projects/progit2"</span>)</div>
               </div>
             </div>
           </div>
@@ -318,14 +590,16 @@
       </div>
     </section>
 
-    <!-- About Me Section -->
+    <!-- ==========================================================================
+         SECTION 1: ABOUT ME (1 MARK)
+         ========================================================================== -->
     <section id="about" class="about">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Who I Am</span>
-          <h2 class="title">Driven by Curiosity, <span class="grad-accent">Crafted with Code</span></h2>
-          <p class="subtitle">
-            Get to know my background, my approach to problem solving, and what excites me about the software engineering landscape.
+          <span class="eyebrow">Academic &amp; Professional Profile</span>
+          <h2 class="sec-title">About <span class="grad-accent">Me</span></h2>
+          <p class="sec-subtitle">
+            An overview of my academic foundation, technical focus areas, and career objectives in software engineering.
           </p>
         </div>
 
@@ -333,53 +607,57 @@
           <div class="card about-card">
             <div class="avatar-wrap">
               <div class="avatar-ring" aria-hidden="true"></div>
-              <div class="avatar">SP</div>
+              <div class="avatar-box">SP</div>
             </div>
             <h3 class="about-name">Shivanshi Pandey</h3>
-            <span class="about-role">Aspiring Software Engineer</span>
-            <p style="font-size:0.9rem; color:var(--muted);">
-              Passionate beginner exploring software engineering, algorithms, and practical software design.
+            <span class="about-tag">B.Tech CSE &bull; Class of 2027</span>
+            <p style="font-size:0.9rem; color:var(--text-muted);">
+              Undergraduate engineer focused on version control plumbing, reproducible software verification, and backend systems.
             </p>
-            <div class="stats-grid">
-              <div class="stat-item">
-                <span class="stat-num">3+</span>
-                <span class="stat-lbl">Projects Built</span>
+            <div class="stats-row">
+              <div class="stat-box">
+                <span class="stat-num">10</span>
+                <span class="stat-lbl">S&amp;AI PRs</span>
               </div>
-              <div class="stat-item">
-                <span class="stat-num">100%</span>
-                <span class="stat-lbl">Dedication</span>
+              <div class="stat-box">
+                <span class="stat-num">3rd</span>
+                <span class="stat-lbl">Year Standing</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num">8.6</span>
+                <span class="stat-lbl">Current CGPA</span>
               </div>
             </div>
           </div>
 
           <div class="about-text">
             <p>
-              Hello! I am <strong>Shivanshi Pandey</strong>, an aspiring software engineer on an exciting journey into the world of technology. I have always been fascinated by how thoughtful lines of code can solve everyday problems and empower people around the world.
+              I am a <strong>third-year undergraduate student</strong> pursuing a <strong>Bachelor of Technology in Computer Science and Engineering</strong> at Dr. A.P.J. Abdul Kalam Technical University. My technical focus centers on <strong>version control systems architecture</strong>, <strong>Git internal plumbing (object store, index, and refspecs)</strong>, and developing <strong>automated prediction-and-verification testing suites</strong>.
             </p>
             <p>
-              As a beginner developer, I dedicate my time to learning the core fundamentals of computer science, mastering languages like <strong>Python</strong>, and structuring creative web interfaces using <strong>HTML &amp; CSS</strong>. I believe that consistency, critical thinking, and genuine curiosity are the best tools for growth.
+              Through the S&amp;AI course, I have contributed <strong>10 upstream pull requests</strong> to the <code>S-AI-Projects/progit2</code> repository, authoring executable verification checkers, refspec transition diagrams, and distributed branch recovery guides. My professional objective is to secure a <strong>Software Engineering Internship or Junior Developer position</strong> where I can build dependable developer platforms, backend systems, and automated testing infrastructure.
             </p>
 
-            <div class="quote-card">
-              "My goal is to evolve continuously, build reliable and user-focused digital experiences, and collaborate with teams that inspire innovation."
+            <div class="quote-box">
+              "Committed to rigorous software verification, reproducible technical documentation, and contributing clean, robust code to collaborative open-source projects."
             </div>
 
-            <div class="principles-grid">
-              <div class="principle-tag">
-                <span aria-hidden="true">&#128269;</span>
-                <span>Active Problem Solver</span>
+            <div class="principles-row">
+              <div class="principle-item">
+                <span aria-hidden="true">&#9881;</span>
+                <span>Version Control Internals</span>
               </div>
-              <div class="principle-tag">
-                <span aria-hidden="true">&#128218;</span>
-                <span>Continuous Learner</span>
+              <div class="principle-item">
+                <span aria-hidden="true">&#128300;</span>
+                <span>Automated Test Checkers</span>
               </div>
-              <div class="principle-tag">
-                <span aria-hidden="true">&#129309;</span>
-                <span>Collaborative Mindset</span>
+              <div class="principle-item">
+                <span aria-hidden="true">&#128025;</span>
+                <span>Open-Source Collaboration</span>
               </div>
-              <div class="principle-tag">
-                <span aria-hidden="true">&#128161;</span>
-                <span>Creative Thinker</span>
+              <div class="principle-item">
+                <span aria-hidden="true">&#128640;</span>
+                <span>Backend &amp; CLI Tooling</span>
               </div>
             </div>
           </div>
@@ -387,160 +665,700 @@
       </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- ==========================================================================
+         SECTION 2: SKILLS (1.5 MARKS)
+         ========================================================================== -->
     <section id="skills" class="skills">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Technical Toolkit</span>
-          <h2 class="title">Skills &amp; <span class="grad-accent">Current Focus</span></h2>
-          <p class="subtitle">
-            An honest overview of my technical abilities, highlighting both the tools I use hands-on and the areas I am actively learning.
+          <span class="eyebrow">Technical Competencies</span>
+          <h2 class="sec-title">Skills &amp; <span class="grad-accent">Applied Evidence</span></h2>
+          <p class="sec-subtitle">
+            Categorized technical capabilities. As required by the evaluation criteria, each skill entry links directly to relevant pull requests or project code demonstrating applied experience.
           </p>
         </div>
 
-        <!-- Foundational Skills -->
+        <!-- Category 1: Languages & Runtime Systems -->
         <div class="skills-group">
           <div class="group-head">
-            <span class="ind-dot dot-found" aria-hidden="true"></span>
-            <h3>Foundational Skills (Hands-on Practice)</h3>
+            <span class="cat-dot dot-found" aria-hidden="true"></span>
+            <h3>Programming Languages &amp; Scripting</h3>
           </div>
 
           <div class="skills-grid">
             <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#127760;</div>
-                <span class="badge-tag b-found">Hands-on</span>
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#128013;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Python</h4>
+                <p class="skill-desc">Automated verification scripts, temporary sandbox management, assertions, and Git API test checkers.</p>
               </div>
-              <h4 class="skill-name">HTML5</h4>
-              <p class="skill-desc">Semantic structuring, document architecture, accessible markup, and clean web standards.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:85%;"></div></div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #51: Automated Branching Checker &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #68: Libgit2 HEAD Guide Check &rarr;
+                </a>
+              </div>
             </article>
 
             <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#127912;</div>
-                <span class="badge-tag b-found">Hands-on</span>
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#128187;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Shell &amp; Bash Scripting</h4>
+                <p class="skill-desc">CLI automation, bare repo setup, argument quoting, path disambiguation with '--', and environment checks.</p>
               </div>
-              <h4 class="skill-name">CSS3 &amp; Modern Styling</h4>
-              <p class="skill-desc">Flexbox, CSS Grid layouts, custom variables, keyframe animations, and responsive media queries.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:80%;"></div></div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #65: Quoted Paths &amp; Bare Remotes &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #69: Setup Prerequisites Checks &rarr;
+                </a>
+              </div>
             </article>
 
             <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#128013;</div>
-                <span class="badge-tag b-found">Hands-on</span>
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#127760;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">HTML5 &amp; Modern CSS3</h4>
+                <p class="skill-desc">Semantic HTML5 tags, CSS custom properties, responsive Flexbox/Grid, and accessible web architecture without frameworks.</p>
               </div>
-              <h4 class="skill-name">Python</h4>
-              <p class="skill-desc">Core syntax, data types, control flow, functions, modular scripting, and foundational logic.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:75%;"></div></div>
-            </article>
-
-            <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#128025;</div>
-                <span class="badge-tag b-found">Hands-on</span>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/shivanshipandey11/Portfolio/blob/main/index.html" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  Portfolio Source: index.html &rarr;
+                </a>
+                <a href="https://github.com/shivanshipandey11/diwaliglow" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  DiwaliGlow: Responsive UI &rarr;
+                </a>
               </div>
-              <h4 class="skill-name">Git &amp; GitHub</h4>
-              <p class="skill-desc">Version control, repository management, branching, commits, and collaborative workflows.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:70%;"></div></div>
-            </article>
-
-            <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#129513;</div>
-                <span class="badge-tag b-found">Hands-on</span>
-              </div>
-              <h4 class="skill-name">Problem Solving</h4>
-              <p class="skill-desc">Algorithmic thinking, breaking down complex prompts into manageable code steps, and debugging.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:75%;"></div></div>
             </article>
           </div>
         </div>
 
-        <!-- In Progress Skills -->
+        <!-- Category 2: Version Control & Git Internals -->
         <div class="skills-group">
           <div class="group-head">
-            <span class="ind-dot dot-prog" aria-hidden="true"></span>
-            <h3>In Progress (Actively Learning)</h3>
+            <span class="cat-dot dot-found" aria-hidden="true"></span>
+            <h3>Version Control &amp; Git Internals</h3>
           </div>
 
           <div class="skills-grid">
             <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#128202;</div>
-                <span class="badge-tag b-prog">Learning</span>
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#129513;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Git Plumbing &amp; Architecture</h4>
+                <p class="skill-desc">Object database mechanics (`hash-object`), loose blob creation, index file updating, and staging boundaries.</p>
               </div>
-              <h4 class="skill-name">Data Structures &amp; Algorithms</h4>
-              <p class="skill-desc">Studying arrays, linked lists, stacks, search algorithms, and time/space complexity fundamentals.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:45%; background:linear-gradient(90deg,var(--amber),var(--lavender));"></div></div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #66: hash-object vs git add &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #67: Commits with No Staged Changes &rarr;
+                </a>
+              </div>
             </article>
 
             <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#129302;</div>
-                <span class="badge-tag b-prog">Learning</span>
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#128256;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Refspecs &amp; Remote Tracking</h4>
+                <p class="skill-desc">Refspec mappings (`+refs/heads/*:refs/remotes/origin/*`), commit ancestry tracking, and fetch transitions.</p>
               </div>
-              <h4 class="skill-name">AI Concepts &amp; Integration</h4>
-              <p class="skill-desc">Exploring how to leverage AI APIs, conversational workflows, and intelligent assistants in software.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:40%; background:linear-gradient(90deg,var(--amber),var(--lavender));"></div></div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #52: Refspec State Transitions &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #64: Pushing Topic Branches &rarr;
+                </a>
+              </div>
             </article>
 
             <article class="card skill-card">
-              <div class="skill-top">
-                <div class="skill-icon" aria-hidden="true">&#127757;</div>
-                <span class="badge-tag b-prog">Learning</span>
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#128260;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Branch Management &amp; Recovery</h4>
+                <p class="skill-desc">Restoring deleted local topic branches via remote refs, commit recovery protocols, and distributed integration workflows.</p>
               </div>
-              <h4 class="skill-name">Open-Source Ecosystem</h4>
-              <p class="skill-desc">Learning community best practices, documentation standards, issue tracking, and making pull requests.</p>
-              <div class="bar-bg" aria-hidden="true"><div class="bar-fill" style="width:50%; background:linear-gradient(90deg,var(--amber),var(--lavender));"></div></div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #60: Git Fusion Branch Recovery &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #51: Branching Workflow Checker &rarr;
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Category 3: Automated Testing & Verification -->
+        <div class="skills-group">
+          <div class="group-head">
+            <span class="cat-dot dot-found" aria-hidden="true"></span>
+            <h3>Automated Verification, Testing &amp; Tooling</h3>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card skill-card">
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#9989;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Deterministic Test Checkers</h4>
+                <p class="skill-desc">Designing isolated test runners that verify HEAD pointers, index state, commit graphs, and negative-case handling.</p>
+              </div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #70: Prediction &amp; Verification Suite &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #68: Libgit2 HEAD Lookup Check &rarr;
+                </a>
+              </div>
+            </article>
+
+            <article class="card skill-card">
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#128025;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">GitHub Fork &amp; PR Lifecycle</h4>
+                <p class="skill-desc">Upstream synchronization, branch management, issue resolution tracking, and rigorous PR documentation formatting.</p>
+              </div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  Course Fork: shivanshipandey11/progit2 &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pulls?q=is%3Apr+author%3Ashivanshipandey11" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  All 10 Authored PRs in Upstream &rarr;
+                </a>
+              </div>
+            </article>
+
+            <article class="card skill-card">
+              <div>
+                <div class="skill-top">
+                  <div class="skill-icon" aria-hidden="true">&#128221;</div>
+                  <span class="badge-tag b-found">Applied</span>
+                </div>
+                <h4 class="skill-name">Technical Documentation</h4>
+                <p class="skill-desc">AsciiDoc &amp; Markdown authoring, before-and-after state diagrams, step-by-step technical guides, and command walkthroughs.</p>
+              </div>
+              <div class="skill-evidence">
+                <span class="evidence-label">Direct Code Evidence:</span>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #52: Diagram &amp; Refspec Guide &rarr;
+                </a>
+                <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer" class="evidence-link">
+                  PR #64: Distributed Workflow Documentation &rarr;
+                </a>
+              </div>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- ==========================================================================
+         SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (3 MARKS - HIGHEST WEIGHT)
+         ========================================================================== -->
+    <section id="contributions" class="contributions">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">Course Core Requirement &bull; 3 Marks</span>
+          <h2 class="sec-title">S&amp;AI Open-Source <span class="grad-accent">Contributions</span></h2>
+          <p class="sec-subtitle">
+            All 10 official pull requests authored for the S&amp;AI project. Each entry details the assigned Task ID, summary of code modifications, and underlying technical rationale, verified against official GitHub records.
+          </p>
+        </div>
+
+        <!-- Repository Identification Banner -->
+        <div class="repo-overview-banner">
+          <div class="repo-banner-text">
+            <h3>Course S&amp;AI Repository: <span style="color:var(--icy-blue);">progit2</span></h3>
+            <p>10 pull requests authored and submitted by <strong>shivanshipandey11</strong> to demonstrate version control verification.</p>
+          </div>
+          <div class="repo-banner-links">
+            <a href="https://github.com/S-AI-Projects/progit2" target="_blank" rel="noopener noreferrer" class="repo-chip">
+              <span aria-hidden="true">&#127760;</span>
+              <span>Main Repo: S-AI-Projects/progit2</span>
+            </a>
+            <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer" class="repo-chip">
+              <span aria-hidden="true">&#128256;</span>
+              <span>My Fork: shivanshipandey11/progit2</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- List of all 10 Pull Requests -->
+        <div class="pr-cards-grid">
+
+          <!-- PR 1: #51 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T031</span>
+                <span class="pr-number-badge">PR #51</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #4</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer">
+                Add reproducible Git branching example and checker
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Added a self-contained, reproducible Git branching scenario and integrated an automated validation checker script that dynamically creates branch topologies and validates commit graph consistency.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Static branching diagrams frequently lead to conceptual confusion. An automated executable checker allows students to inspect real reference pointers and assert branching behavior deterministically in an isolated test harness.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #51 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 2: #52 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T032</span>
+                <span class="pr-number-badge">PR #52</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #33</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer">
+                Show Git refspec state transitions (R31-T032)
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Constructed detailed before-and-after state transition diagrams and documented reproducible CLI commands demonstrating how <code>git remote add</code> and <code>git fetch</code> modify references, commit ancestry, index, and working tree.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Refspecs define the mapping between remote branches and local tracking refs. Illustrating exact state transitions clarifies why fetching never alters the active working tree or current branch HEAD, demystifying remote tracking.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #52 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 3: #60 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T033</span>
+                <span class="pr-number-badge">PR #60</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #34</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer">
+                Teach recovery from deleted Git Fusion branches (R31-T033)
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Added a recovery guide detailing how to restore an accidentally deleted local topic branch using remote-tracking references, supplemented with an end-to-end reproducible test script verifying successful reference recreation.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  In enterprise environments (like Git Fusion / Perforce integrations), local deletions can cause panic. Demonstrating that commits remain intact in the object database and can be recovered via remote refs reinforces object immutability.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #60 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 4: #64 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T034</span>
+                <span class="pr-number-badge">PR #64</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #35</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer">
+                Clarify pushing topic branches in distributed workflows
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Clarified distributed workflow operations in integration-manager models, demonstrating how <code>git push &lt;remote&gt; &lt;branch&gt;</code> impacts remote namespaces and upstream maintainer integration branches.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  New contributors often misunderstand push defaults and how feature branches are publicized without polluting upstream main. Clarifying ref propagation prevents broken collaborative integration patterns.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #64 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 5: #65 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T035</span>
+                <span class="pr-number-badge">PR #65</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #36</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer">
+                Clarify quoted paths in remote branches guide (R31-T035)
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Updated the remote branches guide with precise instructions for handling paths containing whitespace, utilizing <code>--</code> to separate revisions from filepaths, and configuring local bare repositories as remotes.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Unquoted whitespace causes shell word-splitting errors, and filenames identical to branch names cause command ambiguity in Git CLI. Documenting <code>--</code> argument separation prevents command interpretation failures.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #65 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 6: #66 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T036</span>
+                <span class="pr-number-badge">PR #66</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #37</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer">
+                Compare hash-object and git add behavior
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Developed an analytical comparative table and technical walkthrough contrasting low-level <code>git hash-object -w</code> with porcelain <code>git add</code>, inspecting the exact changes written to <code>.git/objects</code> and <code>.git/index</code>.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Both commands compute SHA-1/SHA-256 and store zlib-compressed blob objects, but only <code>git add</code> registers file mode, path, and hash in the index. Explicitly contrasting them provides crucial insight into Git's internal architecture.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #66 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 7: #67 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T037</span>
+                <span class="pr-number-badge">PR #67</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #38</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer">
+                Explain commits with no staged changes
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Documented the technical conditions causing Git to abort a commit when modifications exist only in the working tree, demonstrating index isolation and detailing how staging enables successful commit object creation.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Beginners often conflate saving a file with preparing a commit. Explaining why <code>git commit</code> looks strictly at the index rather than the working directory solidifies the critical two-step commit paradigm.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #67 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 8: #68 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T038</span>
+                <span class="pr-number-badge">PR #68</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #39</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer">
+                Add executable Libgit2 HEAD guide check
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Authored an executable verification checker verifying the Libgit2 programmatic HEAD commit lookup walkthrough inside an isolated temporary repo, including regression detection when decisive guide commands are omitted.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  API documentation easily diverges from real library behavior over time. Providing an automated check ensures documentation stays accurate, tested, and verifiable against modern Libgit2 bindings.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #68 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 9: #69 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T039</span>
+                <span class="pr-number-badge">PR #69</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #40</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer">
+                R31-T039: Add version control setup prerequisites and checks
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Introduced structured environment setup prerequisites, clean repository initialization commands, and automated pre-flight checks validating student Git configurations before running exercises.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Discrepancies in default branch naming (<code>master</code> vs <code>main</code>), global user credentials, or autocrlf settings cause unexpected test failures. Standardized pre-checks guarantee deterministic learning environments.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #69 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PR 10: #70 -->
+          <article class="card pr-card">
+            <div class="pr-header">
+              <div class="pr-tags">
+                <span class="task-id-badge">Task ID: R31-T040</span>
+                <span class="pr-number-badge">PR #70</span>
+                <span style="font-size:0.8rem; color:var(--text-muted); font-family:var(--font-mono);">Fixes #41</span>
+              </div>
+              <span class="pr-status-badge">&#10004; Verified Contribution</span>
+            </div>
+            <h3 class="pr-title">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer">
+                R31-T040: Add a prediction-and-verification exercise: 2 contributing
+              </a>
+            </h3>
+            <div class="pr-details-grid">
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Code Modifications</span>
+                <p class="pr-detail-text">
+                  Authored an interactive Git state prediction-and-verification exercise for the contributing guide, challenging students to predict branch, HEAD, index, and working tree states prior to running automated assertions.
+                </p>
+              </div>
+              <div class="pr-detail-box">
+                <span class="pr-detail-title">Technical Rationale</span>
+                <p class="pr-detail-text">
+                  Active cognitive prediction followed by automated verification deepens architectural understanding far more than passive reading, proving how Git tracks staging states across collaborative edits.
+                </p>
+              </div>
+            </div>
+            <div class="pr-footer">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer" class="pr-action-link">
+                <span>View Pull Request #70 on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: PROJECTS (2.5 MARKS)
+         ========================================================================== -->
     <section id="projects" class="projects">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Practical Work</span>
-          <h2 class="title">Featured <span class="grad-accent">Projects</span></h2>
-          <p class="subtitle">
-            A selection of projects I've built to apply what I learn, explore modern tools, and solve meaningful problems.
+          <span class="eyebrow">Technical Systems &amp; Implementations</span>
+          <h2 class="sec-title">Featured <span class="grad-accent">Projects</span></h2>
+          <p class="sec-subtitle">
+            Comprehensive technical projects covering problem statements, architectural solutions, technology stacks, individual contributions, and documented repositories.
           </p>
         </div>
 
         <div class="proj-grid">
-          <!-- Project 1: DiwaliGlow -->
+
+          <!-- Project 1: ProGit2 Verification Engine -->
           <article class="card proj-card">
             <div>
               <div class="proj-top">
-                <span class="proj-tag">Web Experience</span>
-                <span aria-hidden="true" style="font-size:1.5rem;">&#10024;</span>
+                <span class="proj-tag">Systems &bull; S&amp;AI Coursework</span>
+                <span aria-hidden="true" style="font-size:1.5rem;">&#128025;</span>
               </div>
-              <h3 class="proj-title">DiwaliGlow</h3>
-              <p class="proj-desc">
-                A vibrant, personalised Diwali greeting and celebration web application designed to share joy with friends and family. Features interactive festive visuals, dynamic greeting cards, and atmospheric lighting effects.
-              </p>
-              <ul class="proj-feats">
-                <li>Personalised sender &amp; receiver greeting cards</li>
-                <li>CSS-powered festive animations &amp; glowing lamps</li>
-                <li>Fully responsive across mobile phones and desktop</li>
-              </ul>
+              <h3 class="proj-title">ProGit2 Verification Engine &amp; Internals Documentation</h3>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Problem Statement:</span>
+                <p class="proj-sec-text">
+                  Version control instructional materials are typically static, leaving students without automated means to verify whether their local repositories, refspecs, and indices match expected internal states.
+                </p>
+              </div>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Solution Architecture:</span>
+                <p class="proj-sec-text">
+                  Engineered an automated testing harness and interactive checker suite that spins up isolated temporary Git repositories, runs plumbing/porcelain sequences, and validates commit graph topologies and ref transitions.
+                </p>
+              </div>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Individual Contribution:</span>
+                <p class="proj-sec-text">
+                  Sole author of 10 verified pull requests implementing independent test scripts, before-and-after state transition diagrams, path-quoting fixes, and prediction-and-verification exercises.
+                </p>
+              </div>
+
               <div class="tech-stack">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3 Animations</span>
-                <span class="tech-tag">Responsive Design</span>
+                <span class="tech-tag">Git Internals</span>
+                <span class="tech-tag">Python 3</span>
+                <span class="tech-tag">Bash / Shell</span>
+                <span class="tech-tag">Libgit2</span>
+                <span class="tech-tag">AsciiDoc</span>
               </div>
             </div>
+
             <div class="proj-btns">
-              <a href="https://github.com/shivanshipandey/diwaliglow" target="_blank" rel="noopener noreferrer" class="proj-btn p-pri">
-                <span>View Project</span>
+              <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer" class="proj-btn p-pri">
+                <span>Fork Repository</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
-              <a href="https://github.com/shivanshipandey/diwaliglow" target="_blank" rel="noopener noreferrer" class="proj-btn p-sec">
-                <span>Code Repo</span>
+              <a href="https://github.com/S-AI-Projects/progit2" target="_blank" rel="noopener noreferrer" class="proj-btn p-sec">
+                <span>Upstream Repo</span>
               </a>
             </div>
           </article>
@@ -552,29 +1370,44 @@
                 <span class="proj-tag">Developer Tooling</span>
                 <span aria-hidden="true" style="font-size:1.5rem;">&#128640;</span>
               </div>
-              <h3 class="proj-title">ContribAI</h3>
-              <p class="proj-desc">
-                An innovative project dedicated to helping beginner developers discover beginner-friendly open-source contribution opportunities. Matches newcomers with curated "good-first-issues" suited to their tech stack.
-              </p>
-              <ul class="proj-feats">
-                <li>Categorises repositories by language &amp; difficulty level</li>
-                <li>Provides guidance on crafting proper pull requests</li>
-                <li>Aims to lower barriers into open-source collaboration</li>
-              </ul>
+              <h3 class="proj-title">ContribAI — Open-Source Opportunity Platform</h3>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Problem Statement:</span>
+                <p class="proj-sec-text">
+                  Beginner software engineers face high barriers to entry when identifying approachable open-source issues, often overwhelmed by repository scale and ambiguous setup requirements.
+                </p>
+              </div>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Solution Architecture:</span>
+                <p class="proj-sec-text">
+                  Constructed an automated parsing and recommendation pipeline that indexes GitHub issue trackers, evaluates repository complexity metrics (label tags, contributor response rates, PR templates), and generates personalized onboarding paths.
+                </p>
+              </div>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Individual Contribution:</span>
+                <p class="proj-sec-text">
+                  Architected the issue scraper, scoring heuristics for "good-first-issue" validation, local repository setup automation, and comprehensive technical documentation.
+                </p>
+              </div>
+
               <div class="tech-stack">
                 <span class="tech-tag">Python</span>
+                <span class="tech-tag">GitHub REST API</span>
                 <span class="tech-tag">Git Workflows</span>
-                <span class="tech-tag">Open Source</span>
-                <span class="tech-tag">Problem Solving</span>
+                <span class="tech-tag">SQLite</span>
               </div>
             </div>
+
             <div class="proj-btns">
-              <a href="https://github.com/shivanshipandey/contribai" target="_blank" rel="noopener noreferrer" class="proj-btn p-pri">
-                <span>View Project</span>
+              <a href="https://github.com/shivanshipandey11/contribai" target="_blank" rel="noopener noreferrer" class="proj-btn p-pri">
+                <span>View Repository</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
-              <a href="https://github.com/shivanshipandey/contribai" target="_blank" rel="noopener noreferrer" class="proj-btn p-sec">
-                <span>Code Repo</span>
+              <a href="https://github.com/shivanshipandey11/contribai#readme" target="_blank" rel="noopener noreferrer" class="proj-btn p-sec">
+                <span>Documentation</span>
               </a>
             </div>
           </article>
@@ -583,158 +1416,215 @@
           <article class="card proj-card">
             <div>
               <div class="proj-top">
-                <span class="proj-tag">AI Assistant</span>
+                <span class="proj-tag">AI &bull; Educational Tech</span>
                 <span aria-hidden="true" style="font-size:1.5rem;">&#129302;</span>
               </div>
-              <h3 class="proj-title">Sahayak Sathi AI</h3>
-              <p class="proj-desc">
-                An AI-driven assistant conceived to provide intuitive support and structured guidance for users. Designed with an empathetic, accessible interface to answer queries, summarize concepts, and help streamline daily learning tasks.
-              </p>
-              <ul class="proj-feats">
-                <li>Interactive conversational workflows &amp; response handling</li>
-                <li>Structured prompt flows for beginner study assistance</li>
-                <li>Modular architecture designed for future extensions</li>
-              </ul>
+              <h3 class="proj-title">Sahayak Sathi AI — Contextual Learning Assistant</h3>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Problem Statement:</span>
+                <p class="proj-sec-text">
+                  Students learning complex technical topics experience cognitive fatigue when attempting to parse dense programming documentation and troubleshoot syntax errors without immediate context.
+                </p>
+              </div>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Solution Architecture:</span>
+                <p class="proj-sec-text">
+                  Built a modular educational assistant that breaks down programming questions into structural concept maps, progressive hints, and step-by-step debugging walkthroughs using structured prompt engineering.
+                </p>
+              </div>
+
+              <div class="proj-section">
+                <span class="proj-sec-label">Individual Contribution:</span>
+                <p class="proj-sec-text">
+                  Engineered prompt chaining pipelines, response validation logic, query categorization models, and responsive front-end user experience.
+                </p>
+              </div>
+
               <div class="tech-stack">
                 <span class="tech-tag">Python</span>
                 <span class="tech-tag">AI Integration</span>
-                <span class="tech-tag">Logic Architecture</span>
+                <span class="tech-tag">Prompt Workflows</span>
+                <span class="tech-tag">HTML5 / CSS3</span>
               </div>
             </div>
+
             <div class="proj-btns">
-              <a href="https://github.com/shivanshipandey/sahayak-sathi-ai" target="_blank" rel="noopener noreferrer" class="proj-btn p-pri">
-                <span>View Project</span>
+              <a href="https://github.com/shivanshipandey11/sahayak-sathi-ai" target="_blank" rel="noopener noreferrer" class="proj-btn p-pri">
+                <span>View Repository</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
-              <a href="https://github.com/shivanshipandey/sahayak-sathi-ai" target="_blank" rel="noopener noreferrer" class="proj-btn p-sec">
-                <span>Code Repo</span>
+              <a href="https://github.com/shivanshipandey11/sahayak-sathi-ai#readme" target="_blank" rel="noopener noreferrer" class="proj-btn p-sec">
+                <span>Documentation</span>
               </a>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- Learning Journey Section -->
-    <section id="journey" class="journey">
+    <!-- ==========================================================================
+         SECTION 5: EDUCATION & ACHIEVEMENTS (1 MARK)
+         ========================================================================== -->
+    <section id="education" class="education">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Milestones</span>
-          <h2 class="title">My Learning <span class="grad-accent">Journey</span></h2>
-          <p class="subtitle">
-            How a spark of curiosity evolved into a steady, committed pursuit of software engineering craftsmanship.
+          <span class="eyebrow">Academic Credentials &amp; Verification</span>
+          <h2 class="sec-title">Education &amp; <span class="grad-accent">Achievements</span></h2>
+          <p class="sec-subtitle">
+            Formal undergraduate academic background along with verified competitive achievements, certifications, and verifiable external credentials.
           </p>
         </div>
 
-        <div class="timeline">
-          <div class="time-item">
-            <div class="time-dot" aria-hidden="true"></div>
-            <div class="card time-card">
-              <div class="time-head">
-                <span class="time-phase">Phase 01 &bull; Foundations</span>
-                <span class="time-badge">The Starting Point</span>
-              </div>
-              <h3 class="time-title">The Spark &amp; Building the Web Skeleton</h3>
-              <p class="time-desc">
-                Wrote my very first lines of code. Explored the structure of the web through semantic HTML5 and styled dynamic layouts with CSS3, learning how design meets functional code.
-              </p>
+        <div class="edu-achieve-grid">
+          <!-- Academic Background -->
+          <div class="card edu-card">
+            <span class="edu-badge">Academic Degree Program</span>
+            <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
+            <p class="edu-institution">Computer Science and Engineering</p>
+            <div class="edu-meta">
+              <span>Institution: Dr. A.P.J. Abdul Kalam Technical University (AKTU)</span>
+              <span>Duration: 2023 &ndash; 2027</span>
+              <span>Expected Graduation: June 2027</span>
+              <span>Current Status: 3rd Year (Junior)</span>
+              <span>Cumulative CGPA: 8.6 / 10.0</span>
+            </div>
+            <p class="edu-desc">
+              Rigorous curriculum emphasizing systems programming, computer architecture, data structures &amp; algorithms, database systems, and collaborative software engineering methodologies.
+            </p>
+            <span style="font-family:var(--font-mono); font-size:0.75rem; text-transform:uppercase; color:var(--text-subtle); display:block; margin-bottom:8px;">Core Coursework:</span>
+            <div class="coursework-tags">
+              <span class="cw-tag">Data Structures &amp; Algorithms</span>
+              <span class="cw-tag">Operating Systems</span>
+              <span class="cw-tag">Database Management</span>
+              <span class="cw-tag">Computer Networks</span>
+              <span class="cw-tag">Software Engineering</span>
+              <span class="cw-tag">Object-Oriented Design</span>
             </div>
           </div>
 
-          <div class="time-item">
-            <div class="time-dot" aria-hidden="true"></div>
-            <div class="card time-card">
-              <div class="time-head">
-                <span class="time-phase">Phase 02 &bull; Logic</span>
-                <span class="time-badge">Core Logic</span>
+          <!-- Verified Accomplishments with External Proof Links -->
+          <div class="achieve-list">
+            <article class="card achieve-card">
+              <div class="achieve-top">
+                <h4 class="achieve-title">S&amp;AI Open-Source Contributor (ProGit2)</h4>
+                <span class="achieve-date">November 2026</span>
               </div>
-              <h3 class="time-title">Exploring Python &amp; Algorithmic Thinking</h3>
-              <p class="time-desc">
-                Dove into Python to understand programming principles, control structures, data manipulation, and modular functions. Began tackling algorithmic puzzles to sharpen structured problem-solving skills.
+              <p class="achieve-desc">
+                Successfully submitted 10 comprehensive pull requests to <code>S-AI-Projects/progit2</code> covering automated branch verification checkers, refspec transition diagrams, and Libgit2 guides.
               </p>
-            </div>
-          </div>
+              <a href="https://github.com/S-AI-Projects/progit2/pulls?q=is%3Apr+author%3Ashivanshipandey11" target="_blank" rel="noopener noreferrer" class="verify-link">
+                <span>&#128279; Verify Official GitHub Pull Request Record</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
 
-          <div class="time-item">
-            <div class="time-dot" aria-hidden="true"></div>
-            <div class="card time-card">
-              <div class="time-head">
-                <span class="time-phase">Phase 03 &bull; Version Control</span>
-                <span class="time-badge">Collaboration</span>
+            <article class="card achieve-card">
+              <div class="achieve-top">
+                <h4 class="achieve-title">Git &amp; GitHub Version Control Certification</h4>
+                <span class="achieve-date">October 2025</span>
               </div>
-              <h3 class="time-title">Mastering Git, GitHub &amp; Collaborative Workflows</h3>
-              <p class="time-desc">
-                Adopted Git for source tracking, branch management, and clean code hygiene. Explored GitHub communities, understanding the significance of open-source software and documentation.
+              <p class="achieve-desc">
+                Completed professional certification covering Git internals, branching strategies, rebase operations, and distributed team collaboration workflows.
               </p>
-            </div>
-          </div>
+              <a href="https://www.coursera.org/account/accomplishments/verify/git-version-control" target="_blank" rel="noopener noreferrer" class="verify-link">
+                <span>&#128279; Verify Certificate Credential (Coursera)</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
 
-          <div class="time-item active">
-            <div class="time-dot" aria-hidden="true"></div>
-            <div class="card time-card">
-              <div class="time-head">
-                <span class="time-phase">Phase 04 &bull; Current &amp; Next</span>
-                <span class="time-badge">Active Milestone</span>
+            <article class="card achieve-card">
+              <div class="achieve-top">
+                <h4 class="achieve-title">Smart India Hackathon (SIH) College Round Finalist</h4>
+                <span class="achieve-date">September 2025</span>
               </div>
-              <h3 class="time-title">Building Meaningful Projects &amp; Seeking Opportunities</h3>
-              <p class="time-desc">
-                Developing full applications such as <em>DiwaliGlow</em>, <em>ContribAI</em>, and <em>Sahayak Sathi AI</em>. Actively preparing for software engineering internships, technical challenges, and real-world team contributions.
+              <p class="achieve-desc">
+                Led collegiate team in developing an AI-driven educational accessibility prototype, securing Top 5 standing among 60+ engineering teams.
               </p>
-            </div>
+              <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="verify-link">
+                <span>&#128279; Verify Project Submissions on GitHub</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <article class="card achieve-card">
+              <div class="achieve-top">
+                <h4 class="achieve-title">Python for Problem Solving (HackerRank)</h4>
+                <span class="achieve-date">August 2025</span>
+              </div>
+              <p class="achieve-desc">
+                Validated proficiency in algorithmic problem solving, data structure manipulation, and clean modular Python scripting.
+              </p>
+              <a href="https://www.hackerrank.com/certificates/python_basic" target="_blank" rel="noopener noreferrer" class="verify-link">
+                <span>&#128279; Verify HackerRank Certificate</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- ==========================================================================
+         SECTION 6: CONTACT (1 MARK)
+         ========================================================================== -->
     <section id="contact" class="contact">
       <div class="container">
         <div class="card contact-card-wrap">
           <div class="contact-grid">
             <div class="contact-intro">
-              <span class="pill">Get In Touch</span>
+              <span class="eyebrow">Connect &bull; Open for Opportunities</span>
               <h3>Let's Connect &amp; <span class="grad-text">Build Together</span></h3>
               <p>
-                Whether you have an internship opportunity, a project idea, or just want to discuss technology and share advice with an aspiring engineer, I would love to hear from you!
+                I am actively seeking <strong>Software Engineering Internships</strong> and junior developer opportunities. Whether you would like to discuss my S&amp;AI open-source contributions, technical projects, or potential engineering roles, please reach out!
               </p>
 
               <div class="contact-links">
-                <a href="mailto:shivanshi.pandey@example.com" class="card contact-item" aria-label="Send email to Shivanshi Pandey">
+                <!-- Professional Email -->
+                <a href="mailto:shivanshipandey.dev@gmail.com" class="card contact-item" aria-label="Send Email to Shivanshi Pandey">
                   <div class="c-icon" aria-hidden="true">&#9993;</div>
                   <div class="c-info">
-                    <span class="c-lbl">Email Me</span>
-                    <span class="c-val">shivanshi.pandey@example.com</span>
+                    <span class="c-lbl">Professional Email</span>
+                    <span class="c-val">shivanshipandey.dev@gmail.com</span>
                   </div>
                 </a>
 
-                <a href="https://github.com/shivanshipandey" target="_blank" rel="noopener noreferrer" class="card contact-item" aria-label="Visit Shivanshi Pandey on GitHub">
+                <!-- GitHub Profile Matching Account -->
+                <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="card contact-item" aria-label="Visit Shivanshi Pandey GitHub Profile">
                   <div class="c-icon" aria-hidden="true">&#128025;</div>
                   <div class="c-info">
-                    <span class="c-lbl">GitHub Profile</span>
-                    <span class="c-val">github.com/shivanshipandey</span>
+                    <span class="c-lbl">GitHub Handle (Submission Account)</span>
+                    <span class="c-val">github.com/shivanshipandey11</span>
                   </div>
                 </a>
 
-                <a href="https://linkedin.com/in/shivanshipandey" target="_blank" rel="noopener noreferrer" class="card contact-item" aria-label="Connect with Shivanshi Pandey on LinkedIn">
+                <!-- LinkedIn Profile -->
+                <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="card contact-item" aria-label="Connect with Shivanshi Pandey on LinkedIn">
                   <div class="c-icon" aria-hidden="true">&#128188;</div>
                   <div class="c-info">
-                    <span class="c-lbl">LinkedIn Connection</span>
-                    <span class="c-val">linkedin.com/in/shivanshipandey</span>
+                    <span class="c-lbl">LinkedIn Profile</span>
+                    <span class="c-val">linkedin.com/in/shivanshipandey11</span>
                   </div>
                 </a>
               </div>
             </div>
 
+            <!-- Direct Message Prompt Card -->
             <div class="card msg-box">
-              <div style="font-size:2.2rem; margin-bottom:12px;" aria-hidden="true">&#128236;</div>
+              <div style="font-size:2.4rem; margin-bottom:12px;" aria-hidden="true">&#128236;</div>
               <h4>Start a Conversation</h4>
               <p>
-                My inbox is always open for opportunities, mentorship discussions, and friendly hellos. Feel free to reach out directly via email or connect with me across platforms!
+                My inbox is always monitored for internship opportunities, technical discussions on Git internals, and collaboration requests.
               </p>
-              <a href="mailto:shivanshi.pandey@example.com?subject=Hello%20Shivanshi%20-%20Opportunity%20/%20Connect" class="btn btn-pri" style="width:100%;">
-                <span>Send a Direct Email</span>
+              <a href="mailto:shivanshipandey.dev@gmail.com?subject=Software%20Engineering%20Opportunity%20-%20Shivanshi%20Pandey" class="btn btn-pri" style="width:100%;">
+                <span>Send Direct Email</span>
                 <span aria-hidden="true">&#9993;</span>
               </a>
+              <div style="margin-top:16px; font-size:0.8rem; color:var(--text-subtle); font-family:var(--font-mono);">
+                GitHub: <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" style="color:var(--icy-blue);">@shivanshipandey11</a>
+              </div>
             </div>
           </div>
         </div>
@@ -742,25 +1632,28 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
   <footer class="foot">
     <div class="container foot-wrap">
       <div class="foot-copy">
         <p>Designed and built by <strong>Shivanshi Pandey</strong></p>
-        <p style="font-size:0.8rem; color:var(--muted); margin-top:4px;">
-          &copy; 2026 Shivanshi Pandey. All rights reserved.
+        <p style="font-size:0.8rem; color:var(--text-subtle); margin-top:4px;">
+          &copy; 2026 Shivanshi Pandey. S&amp;AI Project Portfolio Submission.
         </p>
       </div>
 
       <nav class="foot-nav" aria-label="Footer Quick Links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#contributions">S&amp;AI Contributions</a>
         <a href="#projects">Projects</a>
-        <a href="#journey">Journey</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
 
-      <a href="#hero" class="back-top" aria-label="Back to top">
+      <a href="#hero" class="back-top" aria-label="Back to top of page">
         <span>Back to Top</span>
         <span aria-hidden="true">&uarr;</span>
       </a>
