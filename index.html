@@ -306,21 +306,24 @@
       margin-bottom: 0.75rem;
     }
     
-    /* BIGGER NAME IN THE MIDDLE OF HOMEPAGE */
+    /* BIGGER NAME IN THE MIDDLE OF HOMEPAGE — ALWAYS IN ONE SINGLE LINE */
     .hero-name {
-      font-size: clamp(4.2rem, 10.5vw, 8rem);
+      font-size: clamp(1.85rem, 5.8vw, 5.25rem);
       font-weight: 800;
-      line-height: 1.02;
-      letter-spacing: -0.03em;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
       margin-bottom: 1.5rem;
       text-transform: uppercase;
-      word-break: break-word;
+      white-space: nowrap;
+      display: inline-block;
+      max-width: 100%;
     }
     .name-gradient {
       background: linear-gradient(135deg, #ffffff 0%, #e0c8ff 25%, #c084fc 50%, #818cf8 75%, #38bdf8 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       display: inline-block;
+      white-space: nowrap;
       filter: drop-shadow(0 8px 45px rgba(167, 139, 250, 0.5));
     }
 
@@ -1050,11 +1053,14 @@
       .nav-links { display: none; } /* Mobile compact */
       .about-meta-grid { grid-template-columns: 1fr; }
       .hero { padding: 3rem 0 3.5rem; }
-      .hero-name { font-size: clamp(3rem, 10vw, 4.5rem); }
+      .hero-name { font-size: clamp(1.65rem, 6.2vw, 3.2rem); white-space: nowrap; }
       .timeline::before { left: 15px; }
       .timeline-dot { left: 6px; }
       .timeline-item { padding-left: 42px; }
       .footer-wrap { flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 480px) {
+      .hero-name { font-size: clamp(1.45rem, 5.8vw, 2.1rem); }
     }
   </style>
 </head>
