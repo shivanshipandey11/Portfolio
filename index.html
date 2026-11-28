@@ -1189,8 +1189,33 @@
       transition: all 0.3s ease;
     }
     .contact-name { font-size: 1.15rem; font-weight: 700; color: #ffffff; }
-    .contact-val { font-size: 0.92rem; color: var(--text-muted); word-break: break-all; }
-    .contact-btn { margin-top: 0.5rem; }
+    .contact-val {
+      font-size: 0.92rem;
+      color: var(--icy-blue);
+      word-break: break-all;
+      transition: all 0.2s ease;
+      display: inline-block;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .contact-val:hover {
+      color: var(--lavender);
+      transform: translateY(-1px);
+    }
+    .contact-btn-group {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 0.5rem;
+    }
+    .contact-btn { margin-top: 0; }
+    .invite-btns {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
 
     .contact-invitation {
       background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(56, 189, 248, 0.08));
@@ -2381,17 +2406,22 @@
           <div class="card contact-card">
             <div class="contact-icon" aria-hidden="true">&#9993;</div>
             <h3 class="contact-name">Email</h3>
-            <p class="contact-val">shivanshipandey11042008@gmail.com</p>
-            <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-accent btn-sm contact-btn">
-              <span>Send Email &rarr;</span>
-            </a>
+            <a href="mailto:shivanshipandey11042008@gmail.com" class="contact-val" title="Click to send email directly">shivanshipandey11042008@gmail.com</a>
+            <div class="contact-btn-group">
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshipandey11042008@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn" title="Open Gmail web compose directly in your browser">
+                <span>Open in Gmail &nearr;</span>
+              </a>
+              <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-sec btn-sm contact-btn" title="Open in default mail client">
+                <span>Mail App &rarr;</span>
+              </a>
+            </div>
           </div>
 
           <!-- GitHub Profile -->
           <div class="card contact-card">
             <div class="contact-icon" aria-hidden="true">&#128025;</div>
             <h3 class="contact-name">GitHub Handle</h3>
-            <p class="contact-val">github.com/shivanshipandey11</p>
+            <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/shivanshipandey11</a>
             <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn">
               <span>View GitHub &nearr;</span>
             </a>
@@ -2401,7 +2431,7 @@
           <div class="card contact-card">
             <div class="contact-icon" aria-hidden="true">&#128188;</div>
             <h3 class="contact-name">LinkedIn Profile</h3>
-            <p class="contact-val">linkedin.com/in/shivanshipandey11</p>
+            <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/shivanshipandey11</a>
             <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn">
               <span>Connect on LinkedIn &nearr;</span>
             </a>
@@ -2414,10 +2444,14 @@
           <p class="invite-desc">
             Whether you want to discuss my S&amp;AI open-source contributions to ProGit2, version control internals, automated verification testing harnesses, or potential software engineering opportunities, my inbox is always open.
           </p>
-          <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-pri">
-            <span>Get in Touch Directly</span>
-            <span aria-hidden="true">&rarr;</span>
-          </a>
+          <div class="invite-btns">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshipandey11042008@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-pri" title="Compose in Gmail directly in your browser">
+              <span>Compose in Gmail (Web) &nearr;</span>
+            </a>
+            <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-sec" title="Send via your default mail application">
+              <span>Send via Mail App &rarr;</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
