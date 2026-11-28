@@ -50,7 +50,7 @@
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height) + 20px); }
+    html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
     body {
       background-color: var(--bg-deep);
       color: var(--text-main);
@@ -190,12 +190,11 @@
     .tag-green { background: rgba(52, 211, 153, 0.12); color: var(--mint); border-color: rgba(52, 211, 153, 0.3); }
 
     /* ==========================================================================
-       HEADER & NAVIGATION BAR
+       HEADER & NAVIGATION BAR (SCROLLS WITH PAGE)
        ========================================================================== */
     .site-nav {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
+      position: relative;
+      z-index: 100;
       height: var(--nav-height);
       background: var(--bg-glass);
       backdrop-filter: blur(16px);
@@ -264,7 +263,11 @@
        ========================================================================== */
     .hero {
       position: relative;
-      padding: 4.5rem 0 5rem;
+      min-height: calc(100vh - var(--nav-height));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3.5rem 0 4.5rem;
       overflow: hidden;
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -275,6 +278,7 @@
       text-align: center;
       position: relative;
       z-index: 2;
+      width: 100%;
     }
     .hero-badge {
       display: inline-flex;
@@ -1044,6 +1048,8 @@
        RESPONSIVE MEDIA QUERIES
        ========================================================================== */
     @media (max-width: 1024px) {
+      .nav-links { gap: 1rem; }
+      .nav-link { font-size: 0.85rem; }
       .about-grid, .edu-grid { grid-template-columns: 1fr; }
       .skills-grid, .pr-cards-grid, .projects-grid { grid-template-columns: 1fr; }
       .dash-body { grid-template-columns: 1fr; }
@@ -1052,7 +1058,7 @@
       .contact-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; } /* Mobile compact */
       .about-meta-grid { grid-template-columns: 1fr; }
-      .hero { padding: 3rem 0 3.5rem; }
+      .hero { min-height: auto; padding: 3rem 0 3.5rem; }
       .hero-name { font-size: clamp(1.65rem, 6.2vw, 3.2rem); white-space: nowrap; }
       .timeline::before { left: 15px; }
       .timeline-dot { left: 6px; }
