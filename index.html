@@ -1,15 +1,20 @@
+y
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shivanshi Pandey - Software Engineering Portfolio featuring S&AI Open-Source Contributions to ProGit2, verified technical projects, skills, and academic achievements.">
+  <meta name="description"
+    content="Shivanshi Pandey - Software Engineering Portfolio featuring S&AI Open-Source Contributions to ProGit2, verified technical projects, skills, and academic achievements.">
   <title>Shivanshi Pandey | Software Engineering Portfolio</title>
 
   <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <style>
     /* ==========================================================================
@@ -49,8 +54,19 @@
       --transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 2rem;
+    }
+
     body {
       background-color: var(--bg-deep);
       color: var(--text-main);
@@ -61,16 +77,38 @@
       position: relative;
     }
 
-    a { color: var(--icy-blue); text-decoration: none; transition: var(--transition); }
-    a:hover { color: var(--lavender); }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--lavender); outline-offset: 3px; border-radius: 4px; }
+    a {
+      color: var(--icy-blue);
+      text-decoration: none;
+      transition: var(--transition);
+    }
 
-    .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; }
+    a:hover {
+      color: var(--lavender);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--lavender);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
 
     /* ==========================================================================
        TYPOGRAPHY & UTILITY CLASSES
        ========================================================================== */
-    .sec-head { text-align: center; margin-bottom: 3.5rem; }
+    .sec-head {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
     .eyebrow {
       display: inline-block;
       font-family: var(--font-mono);
@@ -87,12 +125,14 @@
       transition: all 0.28s ease;
       cursor: default;
     }
+
     .eyebrow:hover {
       background: rgba(192, 132, 252, 0.2);
       border-color: var(--lavender);
       transform: translateY(-2px);
       box-shadow: 0 0 16px rgba(192, 132, 252, 0.3);
     }
+
     .sec-title {
       font-size: clamp(2rem, 4vw, 2.75rem);
       font-weight: 800;
@@ -103,10 +143,12 @@
       transition: all 0.3s ease;
       display: inline-block;
     }
+
     .sec-title:hover {
       transform: translateX(4px);
       filter: drop-shadow(0 0 20px rgba(167, 139, 250, 0.5));
     }
+
     .sec-subtitle {
       font-size: 1.05rem;
       color: var(--text-muted);
@@ -114,6 +156,7 @@
       margin: 0 auto;
       line-height: 1.6;
     }
+
     .grad-accent {
       background: linear-gradient(135deg, var(--lavender), var(--icy-blue));
       -webkit-background-clip: text;
@@ -136,29 +179,34 @@
       line-height: 1;
       border: 1px solid transparent;
     }
+
     .btn-pri {
       background: linear-gradient(135deg, var(--purple-primary), var(--purple-deep));
       color: #ffffff !important;
       box-shadow: 0 4px 20px rgba(139, 92, 246, 0.35);
       transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .btn-pri:hover {
       transform: translateY(-3px) scale(1.02);
       box-shadow: 0 10px 30px rgba(139, 92, 246, 0.6), 0 0 20px rgba(56, 189, 248, 0.35);
       background: linear-gradient(135deg, #9d6fff, #7175f3);
     }
+
     .btn-accent {
       background: rgba(56, 189, 248, 0.12);
       border-color: rgba(56, 189, 248, 0.4);
       color: var(--icy-blue) !important;
       transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .btn-accent:hover {
       background: rgba(56, 189, 248, 0.24);
       transform: translateY(-3px) scale(1.02);
       border-color: var(--icy-cyan);
       box-shadow: 0 8px 25px rgba(56, 189, 248, 0.4), 0 0 20px rgba(34, 211, 238, 0.3);
     }
+
     .btn-sec {
       background: rgba(255, 255, 255, 0.05);
       border-color: var(--border-subtle);
@@ -166,6 +214,7 @@
       backdrop-filter: blur(8px);
       transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .btn-sec:hover {
       background: rgba(255, 255, 255, 0.12);
       border-color: var(--lavender);
@@ -173,7 +222,11 @@
       transform: translateY(-3px) scale(1.02);
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), 0 0 15px rgba(167, 139, 250, 0.25);
     }
-    .btn-sm { padding: 0.5rem 1rem; font-size: 0.85rem; }
+
+    .btn-sm {
+      padding: 0.5rem 1rem;
+      font-size: 0.85rem;
+    }
 
     /* Cards */
     .card {
@@ -182,12 +235,13 @@
       border-radius: var(--radius-lg);
       backdrop-filter: blur(12px);
       transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
-                  border-color 0.3s ease,
-                  box-shadow 0.3s ease,
-                  background 0.3s ease;
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
       position: relative;
       overflow: hidden;
     }
+
     .card:hover {
       background: var(--bg-card-hover);
       border-color: rgba(167, 139, 250, 0.5);
@@ -208,9 +262,24 @@
       color: var(--text-muted);
       border: 1px solid var(--border-subtle);
     }
-    .tag-purple { background: rgba(139, 92, 246, 0.12); color: var(--lavender); border-color: rgba(139, 92, 246, 0.3); }
-    .tag-blue { background: rgba(56, 189, 248, 0.12); color: var(--icy-blue); border-color: rgba(56, 189, 248, 0.3); }
-    .tag-green { background: rgba(52, 211, 153, 0.12); color: var(--mint); border-color: rgba(52, 211, 153, 0.3); }
+
+    .tag-purple {
+      background: rgba(139, 92, 246, 0.12);
+      color: var(--lavender);
+      border-color: rgba(139, 92, 246, 0.3);
+    }
+
+    .tag-blue {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--icy-blue);
+      border-color: rgba(56, 189, 248, 0.3);
+    }
+
+    .tag-green {
+      background: rgba(52, 211, 153, 0.12);
+      color: var(--mint);
+      border-color: rgba(52, 211, 153, 0.3);
+    }
 
     /* ==========================================================================
        HEADER & NAVIGATION BAR (SCROLLS WITH PAGE)
@@ -226,12 +295,14 @@
       display: flex;
       align-items: center;
     }
+
     .nav-wrap {
       display: flex;
       align-items: center;
       justify-content: space-between;
       width: 100%;
     }
+
     .brand {
       display: flex;
       align-items: center;
@@ -240,7 +311,11 @@
       font-size: 1.15rem;
       color: var(--text-main);
     }
-    .brand:hover { color: #ffffff; }
+
+    .brand:hover {
+      color: #ffffff;
+    }
+
     .brand-logo {
       width: 40px;
       height: 40px;
@@ -255,12 +330,14 @@
       color: #ffffff;
       box-shadow: 0 0 16px rgba(139, 92, 246, 0.5);
     }
+
     .nav-links {
       display: flex;
       align-items: center;
       gap: 1.5rem;
       list-style: none;
     }
+
     .nav-link {
       color: var(--text-muted);
       font-size: 0.9rem;
@@ -268,7 +345,11 @@
       position: relative;
       padding: 0.4rem 0;
     }
-    .nav-link:hover { color: #ffffff; }
+
+    .nav-link:hover {
+      color: #ffffff;
+    }
+
     .nav-link::after {
       content: '';
       position: absolute;
@@ -279,7 +360,10 @@
       background: linear-gradient(90deg, var(--lavender), var(--icy-blue));
       transition: width 0.2s ease;
     }
-    .nav-link:hover::after { width: 100%; }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
 
     /* ==========================================================================
        HERO SECTION — PROMINENT, CENTERED, BIG NAME IN MIDDLE
@@ -294,6 +378,7 @@
       overflow: hidden;
       border-bottom: 1px solid var(--border-subtle);
     }
+
     .hero-container {
       display: flex;
       flex-direction: column;
@@ -303,6 +388,7 @@
       z-index: 2;
       width: 100%;
     }
+
     .hero-badge {
       display: inline-flex;
       align-items: center;
@@ -319,12 +405,14 @@
       transition: all 0.3s ease;
       cursor: default;
     }
+
     .hero-badge:hover {
       background: rgba(52, 211, 153, 0.16);
       border-color: rgba(52, 211, 153, 0.6);
       transform: translateY(-2px);
       box-shadow: 0 0 22px rgba(52, 211, 153, 0.35);
     }
+
     .badge-dot {
       width: 8px;
       height: 8px;
@@ -332,6 +420,7 @@
       background: var(--mint);
       box-shadow: 0 0 10px var(--mint);
     }
+
     .hero-intro {
       font-family: var(--font-mono);
       font-size: 1.35rem;
@@ -342,11 +431,12 @@
       margin-bottom: 0.75rem;
       transition: all 0.3s ease;
     }
+
     .hero-intro:hover {
       color: #ffffff;
       letter-spacing: 0.26em;
     }
-    
+
     /* BIGGER NAME IN THE MIDDLE OF HOMEPAGE — ALWAYS IN ONE SINGLE LINE WITH HOVER EFFECT */
     .hero-name {
       font-size: clamp(2.2rem, 6.7vw, 6.1rem);
@@ -360,14 +450,16 @@
       max-width: 100%;
       cursor: pointer;
       transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-                  letter-spacing 0.35s ease,
-                  filter 0.35s ease;
+        letter-spacing 0.35s ease,
+        filter 0.35s ease;
     }
+
     .hero-name:hover {
       transform: scale(1.03) translateY(-3px);
       letter-spacing: -0.005em;
       filter: drop-shadow(0 0 35px rgba(167, 139, 250, 0.85)) drop-shadow(0 0 65px rgba(56, 189, 248, 0.55));
     }
+
     .name-gradient {
       background: linear-gradient(135deg, #ffffff 0%, #e0c8ff 25%, #c084fc 50%, #818cf8 75%, #38bdf8 100%);
       background-size: 200% auto;
@@ -378,6 +470,7 @@
       filter: drop-shadow(0 8px 45px rgba(167, 139, 250, 0.5));
       transition: background-position 0.6s ease;
     }
+
     .hero-name:hover .name-gradient {
       background-position: right center;
     }
@@ -390,6 +483,7 @@
       line-height: 1.4;
       margin-bottom: 1.2rem;
     }
+
     .hero-bio {
       font-size: 1.08rem;
       color: var(--text-muted);
@@ -397,6 +491,7 @@
       line-height: 1.75;
       margin-bottom: 2.25rem;
     }
+
     .hero-cta-group {
       display: flex;
       flex-wrap: wrap;
@@ -417,11 +512,13 @@
       text-align: left;
       transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .hero-dashboard:hover {
       border-color: rgba(167, 139, 250, 0.45);
       box-shadow: 0 25px 65px -12px rgba(0, 0, 0, 0.8), 0 0 45px rgba(139, 92, 246, 0.32);
       transform: translateY(-4px);
     }
+
     .dash-header {
       background: rgba(255, 255, 255, 0.03);
       border-bottom: 1px solid var(--border-subtle);
@@ -430,16 +527,36 @@
       align-items: center;
       justify-content: space-between;
     }
-    .dash-dots { display: flex; gap: 7px; }
-    .dash-dot { width: 11px; height: 11px; border-radius: 50%; }
-    .dash-dot.red { background: #ef4444; }
-    .dash-dot.yellow { background: #eab308; }
-    .dash-dot.green { background: #22c55e; }
+
+    .dash-dots {
+      display: flex;
+      gap: 7px;
+    }
+
+    .dash-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+
+    .dash-dot.red {
+      background: #ef4444;
+    }
+
+    .dash-dot.yellow {
+      background: #eab308;
+    }
+
+    .dash-dot.green {
+      background: #22c55e;
+    }
+
     .dash-title {
       font-family: var(--font-mono);
       font-size: 0.82rem;
       color: var(--text-muted);
     }
+
     .dash-body {
       padding: 1.5rem;
       display: grid;
@@ -447,6 +564,7 @@
       gap: 1.5rem;
       align-items: center;
     }
+
     .dash-code {
       font-family: var(--font-mono);
       font-size: 0.85rem;
@@ -458,16 +576,34 @@
       border: 1px solid var(--border-subtle);
       overflow-x: auto;
     }
-    .tok-kw { color: #f472b6; }
-    .tok-fn { color: #38bdf8; }
-    .tok-str { color: #34d399; }
-    .tok-comment { color: #64748b; font-style: italic; }
-    .tok-title { color: #fbbf24; }
+
+    .tok-kw {
+      color: #f472b6;
+    }
+
+    .tok-fn {
+      color: #38bdf8;
+    }
+
+    .tok-str {
+      color: #34d399;
+    }
+
+    .tok-comment {
+      color: #64748b;
+      font-style: italic;
+    }
+
+    .tok-title {
+      color: #fbbf24;
+    }
+
     .dash-stats {
       display: flex;
       flex-direction: column;
       gap: 1rem;
     }
+
     .dash-stat-item {
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border-subtle);
@@ -478,12 +614,14 @@
       gap: 0.2rem;
       transition: all 0.25s ease;
     }
+
     .dash-stat-item:hover {
       background: rgba(255, 255, 255, 0.08);
       border-color: rgba(167, 139, 250, 0.5);
       transform: translateY(-2px);
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
     }
+
     .stat-num {
       font-size: 1.75rem;
       font-weight: 800;
@@ -491,6 +629,7 @@
       font-family: var(--font-mono);
       line-height: 1;
     }
+
     .stat-lbl {
       font-size: 0.8rem;
       color: var(--text-muted);
@@ -513,7 +652,7 @@
     .bg-grid {
       position: absolute;
       inset: 0;
-      background-image: 
+      background-image:
         linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
       background-size: 44px 44px;
@@ -577,7 +716,7 @@
     .bg-stardust {
       position: absolute;
       inset: 0;
-      background-image: 
+      background-image:
         radial-gradient(1.5px 1.5px at 18% 22%, rgba(255, 255, 255, 0.5), transparent),
         radial-gradient(1px 1px at 38% 52%, rgba(192, 132, 252, 0.6), transparent),
         radial-gradient(1.5px 1.5px at 72% 18%, rgba(56, 189, 248, 0.6), transparent),
@@ -588,37 +727,67 @@
     }
 
     @keyframes floatAurora1 {
-      0% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(60px, 40px) scale(1.08); }
-      100% { transform: translate(-40px, 70px) scale(0.95); }
+      0% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate(60px, 40px) scale(1.08);
+      }
+
+      100% {
+        transform: translate(-40px, 70px) scale(0.95);
+      }
     }
 
     @keyframes floatAurora2 {
-      0% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(-50px, 60px) scale(1.12); }
-      100% { transform: translate(40px, -30px) scale(0.92); }
+      0% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate(-50px, 60px) scale(1.12);
+      }
+
+      100% {
+        transform: translate(40px, -30px) scale(0.92);
+      }
     }
 
     @keyframes floatAurora3 {
-      0% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(50px, -40px) scale(1.05); }
-      100% { transform: translate(-30px, 50px) scale(0.98); }
+      0% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate(50px, -40px) scale(1.05);
+      }
+
+      100% {
+        transform: translate(-30px, 50px) scale(0.98);
+      }
     }
 
     /* ==========================================================================
        SECTION 1: ABOUT ME (1 MARK)
        ========================================================================== */
-    .section { padding: 5rem 0; border-bottom: 1px solid var(--border-subtle); }
+    .section {
+      padding: 5rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 2fr;
       gap: 2.5rem;
       align-items: start;
     }
+
     .about-profile-card {
       padding: 2.25rem;
       text-align: center;
     }
+
     .avatar-ring {
       width: 130px;
       height: 130px;
@@ -628,6 +797,7 @@
       background: linear-gradient(135deg, var(--lavender), var(--icy-blue));
       box-shadow: 0 0 24px rgba(139, 92, 246, 0.4);
     }
+
     .avatar-inner {
       width: 100%;
       height: 100%;
@@ -641,9 +811,28 @@
       font-weight: 800;
       color: #ffffff;
     }
-    .profile-name { font-size: 1.4rem; font-weight: 700; margin-bottom: 0.35rem; color: #ffffff; }
-    .profile-role { font-size: 0.9rem; color: var(--lavender); font-weight: 600; margin-bottom: 1.25rem; }
-    .profile-chips { display: flex; flex-direction: column; gap: 0.5rem; text-align: left; }
+
+    .profile-name {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+      color: #ffffff;
+    }
+
+    .profile-role {
+      font-size: 0.9rem;
+      color: var(--lavender);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .profile-chips {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      text-align: left;
+    }
+
     .profile-chip {
       display: flex;
       justify-content: space-between;
@@ -653,8 +842,16 @@
       border-radius: var(--radius-sm);
       border: 1px solid var(--border-subtle);
     }
-    .profile-chip span:first-child { color: var(--text-muted); }
-    .profile-chip span:last-child { color: var(--text-main); font-weight: 600; font-family: var(--font-mono); }
+
+    .profile-chip span:first-child {
+      color: var(--text-muted);
+    }
+
+    .profile-chip span:last-child {
+      color: var(--text-main);
+      font-weight: 600;
+      font-family: var(--font-mono);
+    }
 
     .about-content-card {
       padding: 2.5rem;
@@ -662,17 +859,23 @@
       flex-direction: column;
       gap: 1.5rem;
     }
+
     .about-lead {
       font-size: 1.15rem;
       line-height: 1.8;
       color: #f1f5f9;
     }
-    .about-lead strong { color: var(--lavender); }
+
+    .about-lead strong {
+      color: var(--lavender);
+    }
+
     .about-p {
       font-size: 1rem;
       line-height: 1.75;
       color: var(--text-muted);
     }
+
     .about-meta-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -681,9 +884,25 @@
       padding-top: 1.5rem;
       border-top: 1px solid var(--border-subtle);
     }
-    .meta-item { display: flex; flex-direction: column; gap: 0.3rem; }
-    .meta-item-title { font-size: 0.8rem; text-transform: uppercase; color: var(--text-subtle); font-family: var(--font-mono); }
-    .meta-item-val { font-size: 0.95rem; font-weight: 600; color: var(--icy-blue); }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .meta-item-title {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--text-subtle);
+      font-family: var(--font-mono);
+    }
+
+    .meta-item-val {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--icy-blue);
+    }
 
     /* ==========================================================================
        SECTION 2: SKILLS & APPLIED EVIDENCE (HORIZONTAL LINE-WISE)
@@ -693,15 +912,18 @@
       flex-direction: column;
       gap: 2rem;
     }
+
     .skill-cat-card {
       padding: 2.25rem 2.5rem;
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .skill-cat-card:hover {
       border-color: rgba(167, 139, 250, 0.5);
       box-shadow: 0 16px 45px -10px rgba(139, 92, 246, 0.22);
       transform: translateY(-3px);
     }
+
     .skill-cat-header {
       display: flex;
       align-items: center;
@@ -710,13 +932,23 @@
       padding-bottom: 0.85rem;
       border-bottom: 1px solid var(--border-subtle);
     }
-    .cat-icon { font-size: 1.4rem; }
-    .cat-title { font-size: 1.2rem; font-weight: 700; color: #ffffff; }
+
+    .cat-icon {
+      font-size: 1.4rem;
+    }
+
+    .cat-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
     .skill-items {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 1.35rem;
     }
+
     .skill-item {
       background: rgba(255, 255, 255, 0.02);
       border: 1px solid var(--border-subtle);
@@ -727,19 +959,27 @@
       flex-direction: column;
       justify-content: space-between;
     }
+
     .skill-item:hover {
       background: rgba(255, 255, 255, 0.06);
       border-color: rgba(167, 139, 250, 0.6);
       transform: translateY(-4px) scale(1.01);
       box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.25), 0 0 15px rgba(56, 189, 248, 0.15);
     }
+
     .skill-item-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 0.5rem;
     }
-    .skill-name { font-weight: 700; font-size: 1rem; color: #f8fafc; }
+
+    .skill-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #f8fafc;
+    }
+
     .skill-badge-level {
       font-size: 0.72rem;
       font-family: var(--font-mono);
@@ -749,7 +989,14 @@
       color: var(--lavender);
       border: 1px solid rgba(192, 132, 252, 0.25);
     }
-    .skill-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 0.85rem; }
+
+    .skill-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 0.85rem;
+    }
+
     .skill-evidence-box {
       background: rgba(0, 0, 0, 0.25);
       border-left: 3px solid var(--icy-blue);
@@ -762,6 +1009,7 @@
       border: 1px solid rgba(255, 255, 255, 0.04);
       border-left: 3px solid var(--icy-blue);
     }
+
     .evidence-label {
       font-size: 0.72rem;
       color: var(--text-subtle);
@@ -769,7 +1017,13 @@
       font-family: var(--font-mono);
       font-weight: 600;
     }
-    .evidence-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    .evidence-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
     .evidence-link {
       color: var(--icy-blue);
       font-weight: 600;
@@ -781,6 +1035,7 @@
       border-radius: 4px;
       transition: all 0.2s ease;
     }
+
     .evidence-link:hover {
       color: #ffffff;
       background: rgba(56, 189, 248, 0.22);
@@ -804,19 +1059,35 @@
       margin-bottom: 2.5rem;
       transition: all 0.3s ease;
     }
+
     .repo-banner:hover {
       border-color: rgba(167, 139, 250, 0.5);
       box-shadow: 0 12px 35px -8px rgba(139, 92, 246, 0.25);
     }
-    .repo-info h3 { font-size: 1.2rem; color: #ffffff; margin-bottom: 0.3rem; }
-    .repo-info p { font-size: 0.92rem; color: var(--text-muted); }
-    .repo-links-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    .repo-info h3 {
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 0.3rem;
+    }
+
+    .repo-info p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .repo-links-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
 
     .pr-cards-grid {
       display: flex;
       flex-direction: column;
       gap: 1.75rem;
     }
+
     .pr-card {
       padding: 2rem 2.25rem;
       display: flex;
@@ -824,12 +1095,14 @@
       gap: 1.25rem;
       transition: all 0.32s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .pr-card:hover {
       border-color: rgba(34, 211, 238, 0.55);
       box-shadow: 0 16px 45px -10px rgba(34, 211, 238, 0.22), 0 0 30px rgba(139, 92, 246, 0.16);
       transform: translateY(-4px);
     }
-    .pr-card > div:first-child {
+
+    .pr-card>div:first-child {
       display: grid;
       grid-template-columns: 1fr 1fr;
       grid-template-areas:
@@ -838,6 +1111,7 @@
         "modifications rationale";
       gap: 1rem 2.25rem;
     }
+
     .pr-header {
       grid-area: header;
       display: flex;
@@ -846,6 +1120,7 @@
       margin-bottom: 0.25rem;
       gap: 0.75rem;
     }
+
     .pr-task-badge {
       font-family: var(--font-mono);
       font-size: 0.78rem;
@@ -858,11 +1133,13 @@
       white-space: nowrap;
       transition: all 0.25s ease;
     }
+
     .pr-card:hover .pr-task-badge {
       background: rgba(34, 211, 238, 0.25);
       border-color: var(--icy-cyan);
       box-shadow: 0 0 15px rgba(34, 211, 238, 0.4);
     }
+
     .pr-num {
       font-family: var(--font-mono);
       font-size: 0.85rem;
@@ -873,10 +1150,12 @@
       border-radius: var(--radius-sm);
       transition: all 0.25s ease;
     }
+
     .pr-card:hover .pr-num {
       background: rgba(52, 211, 153, 0.25);
       box-shadow: 0 0 15px rgba(52, 211, 153, 0.4);
     }
+
     .pr-title {
       grid-area: title;
       font-size: 1.25rem;
@@ -886,10 +1165,12 @@
       margin-bottom: 0.5rem;
       transition: color 0.25s ease;
     }
+
     .pr-card:hover .pr-title {
       color: var(--lavender);
     }
-    .pr-card > div:first-child > .pr-block:nth-of-type(1) {
+
+    .pr-card>div:first-child>.pr-block:nth-of-type(1) {
       grid-area: modifications;
       margin-bottom: 0;
       background: rgba(255, 255, 255, 0.02);
@@ -898,7 +1179,8 @@
       border: 1px solid rgba(255, 255, 255, 0.05);
       transition: all 0.25s ease;
     }
-    .pr-card > div:first-child > .pr-block:nth-of-type(2) {
+
+    .pr-card>div:first-child>.pr-block:nth-of-type(2) {
       grid-area: rationale;
       margin-bottom: 0;
       background: rgba(255, 255, 255, 0.02);
@@ -907,10 +1189,12 @@
       border: 1px solid rgba(255, 255, 255, 0.05);
       transition: all 0.25s ease;
     }
-    .pr-card:hover > div:first-child > .pr-block {
+
+    .pr-card:hover>div:first-child>.pr-block {
       border-color: rgba(255, 255, 255, 0.1);
       background: rgba(255, 255, 255, 0.035);
     }
+
     .pr-block-lbl {
       font-size: 0.72rem;
       font-family: var(--font-mono);
@@ -920,11 +1204,13 @@
       margin-bottom: 0.4rem;
       font-weight: 600;
     }
+
     .pr-block-text {
       font-size: 0.9rem;
       color: var(--text-muted);
       line-height: 1.6;
     }
+
     .pr-footer {
       margin-top: 0.5rem;
       padding-top: 1.25rem;
@@ -933,6 +1219,7 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .pr-status-badge {
       font-size: 0.8rem;
       color: var(--mint);
@@ -951,6 +1238,7 @@
       grid-template-columns: repeat(2, 1fr);
       gap: 2rem;
     }
+
     .proj-card {
       padding: 2.25rem;
       display: flex;
@@ -958,17 +1246,20 @@
       justify-content: space-between;
       transition: all 0.32s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .proj-card:hover {
       border-color: rgba(167, 139, 250, 0.55);
       box-shadow: 0 20px 50px -12px rgba(139, 92, 246, 0.28), 0 0 25px rgba(56, 189, 248, 0.15);
       transform: translateY(-5px);
     }
+
     .proj-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 1rem;
     }
+
     .proj-category {
       font-family: var(--font-mono);
       font-size: 0.75rem;
@@ -979,6 +1270,7 @@
       padding: 0.25rem 0.65rem;
       border-radius: var(--radius-full);
     }
+
     .proj-title {
       font-size: 1.35rem;
       font-weight: 700;
@@ -986,10 +1278,15 @@
       margin-bottom: 1.25rem;
       transition: color 0.25s ease;
     }
+
     .proj-card:hover .proj-title {
       color: var(--lavender);
     }
-    .proj-section-item { margin-bottom: 1rem; }
+
+    .proj-section-item {
+      margin-bottom: 1rem;
+    }
+
     .proj-sec-title {
       font-size: 0.78rem;
       font-family: var(--font-mono);
@@ -999,8 +1296,20 @@
       letter-spacing: 0.05em;
       margin-bottom: 0.3rem;
     }
-    .proj-sec-p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; }
-    .proj-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 1.25rem 0; }
+
+    .proj-sec-p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .proj-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 1.25rem 0;
+    }
+
     .proj-footer {
       padding-top: 1.25rem;
       border-top: 1px solid var(--border-subtle);
@@ -1019,6 +1328,7 @@
       margin: 0 auto;
       padding: 1rem 0;
     }
+
     .timeline::before {
       content: '';
       position: absolute;
@@ -1028,12 +1338,17 @@
       width: 2px;
       background: linear-gradient(180deg, var(--lavender), var(--icy-blue), rgba(139, 92, 246, 0.1));
     }
+
     .timeline-item {
       position: relative;
       padding-left: 55px;
       margin-bottom: 2.5rem;
     }
-    .timeline-item:last-child { margin-bottom: 0; }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
     .timeline-dot {
       position: absolute;
       left: 11px;
@@ -1046,6 +1361,7 @@
       box-shadow: 0 0 12px var(--lavender);
       z-index: 2;
     }
+
     .timeline-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
@@ -1053,11 +1369,13 @@
       padding: 1.5rem;
       transition: var(--transition);
     }
+
     .timeline-card:hover {
       border-color: var(--border-glow);
       background: var(--bg-card-hover);
       transform: translateX(4px);
     }
+
     .timeline-date {
       font-family: var(--font-mono);
       font-size: 0.78rem;
@@ -1067,8 +1385,20 @@
       margin-bottom: 0.35rem;
       display: inline-block;
     }
-    .timeline-title { font-size: 1.15rem; font-weight: 700; color: #ffffff; margin-bottom: 0.5rem; }
-    .timeline-desc { font-size: 0.92rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0.85rem; }
+
+    .timeline-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 0.85rem;
+    }
 
     /* ==========================================================================
        SECTION 6: EDUCATION & ACHIEVEMENTS (1 MARK)
@@ -1079,18 +1409,39 @@
       gap: 2.5rem;
       align-items: start;
     }
+
     .edu-card {
       padding: 2.25rem;
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .edu-card:hover {
       border-color: rgba(167, 139, 250, 0.5);
       box-shadow: 0 16px 45px -10px rgba(139, 92, 246, 0.22);
       transform: translateY(-4px);
     }
-    .edu-degree { font-size: 1.3rem; font-weight: 700; color: #ffffff; margin-bottom: 0.25rem; }
-    .edu-inst { font-size: 1rem; color: var(--lavender); font-weight: 600; margin-bottom: 1.25rem; }
-    .edu-meta-list { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+
+    .edu-degree {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-inst {
+      font-size: 1rem;
+      color: var(--lavender);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .edu-meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
     .edu-meta-row {
       display: flex;
       justify-content: space-between;
@@ -1098,12 +1449,37 @@
       padding-bottom: 0.5rem;
       border-bottom: 1px solid var(--border-subtle);
     }
-    .edu-meta-row span:first-child { color: var(--text-muted); }
-    .edu-meta-row span:last-child { color: #f1f5f9; font-weight: 600; font-family: var(--font-mono); }
-    .edu-courses-title { font-size: 0.82rem; font-family: var(--font-mono); text-transform: uppercase; color: var(--text-subtle); margin-bottom: 0.6rem; }
-    .edu-course-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 
-    .achievements-col { display: flex; flex-direction: column; gap: 1.25rem; }
+    .edu-meta-row span:first-child {
+      color: var(--text-muted);
+    }
+
+    .edu-meta-row span:last-child {
+      color: #f1f5f9;
+      font-weight: 600;
+      font-family: var(--font-mono);
+    }
+
+    .edu-courses-title {
+      font-size: 0.82rem;
+      font-family: var(--font-mono);
+      text-transform: uppercase;
+      color: var(--text-subtle);
+      margin-bottom: 0.6rem;
+    }
+
+    .edu-course-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .achievements-col {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
     .ach-card {
       padding: 1.4rem;
       display: flex;
@@ -1111,11 +1487,13 @@
       align-items: flex-start;
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .ach-card:hover {
       border-color: rgba(56, 189, 248, 0.45);
       box-shadow: 0 12px 35px -8px rgba(56, 189, 248, 0.2);
       transform: translateY(-3px);
     }
+
     .ach-icon-box {
       font-size: 1.6rem;
       width: 48px;
@@ -1128,8 +1506,18 @@
       justify-content: center;
       flex-shrink: 0;
     }
-    .ach-body { flex: 1; }
-    .ach-title { font-size: 1.05rem; font-weight: 700; color: #ffffff; margin-bottom: 0.25rem; }
+
+    .ach-body {
+      flex: 1;
+    }
+
+    .ach-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.25rem;
+    }
+
     .ach-date {
       font-family: var(--font-mono);
       font-size: 0.78rem;
@@ -1137,7 +1525,14 @@
       margin-bottom: 0.5rem;
       font-weight: 600;
     }
-    .ach-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 0.65rem; }
+
+    .ach-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 0.65rem;
+    }
+
     .ach-verify-link {
       display: inline-flex;
       align-items: center;
@@ -1147,7 +1542,12 @@
       color: var(--lavender);
       transition: all 0.2s ease;
     }
-    .ach-verify-link:hover { color: #ffffff; text-decoration: underline; transform: translateX(3px); }
+
+    .ach-verify-link:hover {
+      color: #ffffff;
+      text-decoration: underline;
+      transform: translateX(3px);
+    }
 
     /* ==========================================================================
        SECTION 7: CONTACT (1 MARK)
@@ -1158,6 +1558,7 @@
       gap: 1.75rem;
       margin-bottom: 2.5rem;
     }
+
     .contact-card {
       padding: 2rem;
       text-align: center;
@@ -1167,15 +1568,18 @@
       gap: 0.85rem;
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .contact-card:hover {
       border-color: rgba(56, 189, 248, 0.55);
       box-shadow: 0 16px 45px -10px rgba(56, 189, 248, 0.22), 0 0 25px rgba(139, 92, 246, 0.15);
       transform: translateY(-5px);
     }
+
     .contact-card:hover .contact-icon {
       transform: scale(1.1) rotate(5deg);
       box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
     }
+
     .contact-icon {
       font-size: 2rem;
       width: 60px;
@@ -1188,7 +1592,13 @@
       justify-content: center;
       transition: all 0.3s ease;
     }
-    .contact-name { font-size: 1.15rem; font-weight: 700; color: #ffffff; }
+
+    .contact-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
     .contact-val {
       font-size: 0.92rem;
       color: var(--icy-blue);
@@ -1198,10 +1608,12 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
+
     .contact-val:hover {
       color: var(--lavender);
       transform: translateY(-1px);
     }
+
     .contact-btn-group {
       display: flex;
       gap: 0.5rem;
@@ -1209,7 +1621,11 @@
       justify-content: center;
       margin-top: 0.5rem;
     }
-    .contact-btn { margin-top: 0; }
+
+    .contact-btn {
+      margin-top: 0;
+    }
+
     .invite-btns {
       display: flex;
       gap: 1rem;
@@ -1227,12 +1643,25 @@
       margin: 0 auto;
       transition: all 0.3s ease;
     }
+
     .contact-invitation:hover {
       border-color: rgba(167, 139, 250, 0.45);
       box-shadow: 0 12px 35px -8px rgba(139, 92, 246, 0.2);
     }
-    .invite-title { font-size: 1.3rem; font-weight: 700; color: #ffffff; margin-bottom: 0.5rem; }
-    .invite-desc { font-size: 0.98rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1.5rem; }
+
+    .invite-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .invite-desc {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
 
     /* ==========================================================================
        FOOTER
@@ -1242,6 +1671,7 @@
       background: rgba(8, 12, 22, 0.95);
       border-top: 1px solid var(--border-subtle);
     }
+
     .footer-wrap {
       display: flex;
       justify-content: space-between;
@@ -1249,12 +1679,39 @@
       flex-wrap: wrap;
       gap: 1.5rem;
     }
-    .footer-brand { display: flex; flex-direction: column; gap: 0.25rem; }
-    .footer-title { font-weight: 700; color: #ffffff; font-size: 1rem; }
-    .footer-copy { font-size: 0.85rem; color: var(--text-subtle); }
-    .footer-links { display: flex; gap: 1.5rem; list-style: none; }
-    .footer-links a { color: var(--text-muted); font-size: 0.88rem; }
-    .footer-links a:hover { color: #ffffff; }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .footer-title {
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 1rem;
+    }
+
+    .footer-copy {
+      font-size: 0.85rem;
+      color: var(--text-subtle);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
     .back-to-top {
       display: inline-flex;
       align-items: center;
@@ -1264,26 +1721,67 @@
       font-family: var(--font-mono);
       transition: all 0.25s ease;
     }
-    .back-to-top:hover { color: var(--lavender); transform: translateY(-2px); }
+
+    .back-to-top:hover {
+      color: var(--lavender);
+      transform: translateY(-2px);
+    }
 
     /* ==========================================================================
        RESPONSIVE MEDIA QUERIES
        ========================================================================== */
     @media (max-width: 1024px) {
-      .nav-links { gap: 1rem; }
-      .nav-link { font-size: 0.85rem; }
-      .about-grid, .edu-grid { grid-template-columns: 1fr; }
-      .projects-grid { grid-template-columns: 1fr; }
-      .dash-body { grid-template-columns: 1fr; }
+      .nav-links {
+        gap: 1rem;
+      }
+
+      .nav-link {
+        font-size: 0.85rem;
+      }
+
+      .about-grid,
+      .edu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .dash-body {
+        grid-template-columns: 1fr;
+      }
     }
+
     @media (max-width: 768px) {
-      .contact-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; } /* Mobile compact */
-      .about-meta-grid { grid-template-columns: 1fr; }
-      .hero { min-height: auto; padding: 3rem 0 3.5rem; }
-      .hero-name { font-size: clamp(1.75rem, 6.4vw, 3.4rem); white-space: nowrap; }
-      .pr-card { padding: 1.5rem; }
-      .pr-card > div:first-child {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      /* Mobile compact */
+      .about-meta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 3rem 0 3.5rem;
+      }
+
+      .hero-name {
+        font-size: clamp(1.75rem, 6.4vw, 3.4rem);
+        white-space: nowrap;
+      }
+
+      .pr-card {
+        padding: 1.5rem;
+      }
+
+      .pr-card>div:first-child {
         grid-template-columns: 1fr;
         grid-template-areas:
           "header"
@@ -1292,17 +1790,39 @@
           "rationale";
         gap: 0.85rem;
       }
-      .pr-footer { flex-direction: column; align-items: flex-start; gap: 0.85rem; }
-      .timeline::before { left: 15px; }
-      .timeline-dot { left: 6px; }
-      .timeline-item { padding-left: 42px; }
-      .footer-wrap { flex-direction: column; text-align: center; }
+
+      .pr-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.85rem;
+      }
+
+      .timeline::before {
+        left: 15px;
+      }
+
+      .timeline-dot {
+        left: 6px;
+      }
+
+      .timeline-item {
+        padding-left: 42px;
+      }
+
+      .footer-wrap {
+        flex-direction: column;
+        text-align: center;
+      }
     }
+
     @media (max-width: 480px) {
-      .hero-name { font-size: clamp(1.48rem, 5.9vw, 2.2rem); }
+      .hero-name {
+        font-size: clamp(1.48rem, 5.9vw, 2.2rem);
+      }
     }
   </style>
 </head>
+
 <body>
 
   <!-- ==========================================================================
@@ -1373,7 +1893,9 @@
 
         <!-- Introduction Summary -->
         <p class="hero-bio">
-          Aspiring Software Engineer &amp; 1st-year B.Tech CSE (AI-ML) undergraduate at Newton School Of Technology X ADYPU, specializing in Git internal plumbing, automated test verification, and reliable software systems. Active open-source contributor with 10 verified pull requests in the S&amp;AI ProGit2 ecosystem.
+          Aspiring Software Engineer &amp; 1st-year B.Tech CSE (AI-ML) undergraduate at Newton School Of Technology X
+          ADYPU, specializing in Git internal plumbing, automated test verification, and reliable software systems.
+          Active open-source contributor with 10 verified pull requests in the S&amp;AI ProGit2 ecosystem.
         </p>
 
         <!-- Action CTAs -->
@@ -1411,9 +1933,11 @@
               <br>
               <p><span class="tok-fn">def</span> <span class="tok-title">verify_student_work</span>():</p>
               <p>&nbsp;&nbsp;harness = GitHarness(repo=<span class="tok-str">"upstream/progit2"</span>)</p>
-              <p>&nbsp;&nbsp;<span class="tok-comment"># Validating all 10 pull requests (R31-T031 to R31-T040)</span></p>
+              <p>&nbsp;&nbsp;<span class="tok-comment"># Validating all 10 pull requests (R31-T031 to R31-T040)</span>
+              </p>
               <p>&nbsp;&nbsp;assert harness.verify_all_pr_assertions() == <span class="tok-kw">True</span></p>
-              <p>&nbsp;&nbsp;<span class="tok-fn">print</span>(<span class="tok-str">"✔ Status: All 10 S&amp;AI PRs Passed Verification!"</span>)</p>
+              <p>&nbsp;&nbsp;<span class="tok-fn">print</span>(<span class="tok-str">"✔ Status: All 10 S&amp;AI PRs
+                  Passed Verification!"</span>)</p>
             </div>
             <div class="dash-stats">
               <div class="dash-stat-item">
@@ -1479,7 +2003,15 @@
           <!-- Academic & Career Content Card (Strict 3–5 Sentences per Rubric) -->
           <div class="card about-content-card">
             <p class="about-lead">
-              I am a <strong>first-year undergraduate student</strong> pursuing a <strong>B.Tech in Computer Science and Engineering (AI-ML)</strong> at <strong>Newton School Of Technology X ADYPU</strong> (Class of 2030). My technical focus centers on <strong>version control systems architecture</strong>, <strong>Git internal plumbing (object store, index, and refspecs)</strong>, and developing <strong>automated prediction-and-verification testing suites</strong>. Through the S&amp;AI course, I have contributed <strong>10 upstream pull requests</strong> to the ProGit2 repository, authoring test suites, architectural diagnostics, and reproducible execution environments. I am actively seeking a <strong>Software Engineering Internship or junior developer role</strong> where I can apply my systems thinking, automated verification expertise, and passion for AI and developer tooling to impactful production software.
+              I am a <strong>first-year undergraduate student</strong> pursuing a <strong>B.Tech in Computer Science and
+                Engineering (AI-ML)</strong> at <strong>Newton School Of Technology X ADYPU</strong> (Class of 2030). My
+              technical focus centers on <strong>version control systems architecture</strong>, <strong>Git internal
+                plumbing (object store, index, and refspecs)</strong>, and developing <strong>automated
+                prediction-and-verification testing suites</strong>. Through the S&amp;AI course, I have contributed
+              <strong>10 upstream pull requests</strong> to the ProGit2 repository, authoring test suites, architectural
+              diagnostics, and reproducible execution environments. I am actively seeking a <strong>Software Engineering
+                Internship or junior developer role</strong> where I can apply my systems thinking, automated
+              verification expertise, and passion for AI and developer tooling to impactful production software.
             </p>
 
             <div class="about-meta-grid">
@@ -1510,7 +2042,8 @@
           <span class="eyebrow">Technical Competencies</span>
           <h2 class="sec-title">Skills &amp; <span class="grad-accent">Applied Evidence</span></h2>
           <p class="sec-subtitle">
-            Categorized technical capabilities. Every entry links directly to relevant pull requests or project code demonstrating applied experience.
+            Categorized technical capabilities. Every entry links directly to relevant pull requests or project code
+            demonstrating applied experience.
           </p>
         </div>
 
@@ -1527,12 +2060,15 @@
                   <span class="skill-name">Python 3</span>
                   <span class="skill-badge-level">Proficient</span>
                 </div>
-                <p class="skill-desc">Automated verification scripts, temporary sandbox isolation, unit test assertions, and Git API test checkers.</p>
+                <p class="skill-desc">Automated verification scripts, temporary sandbox isolation, unit test assertions,
+                  and Git API test checkers.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #51: Branching Checker &rarr;</a>
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #68: Libgit2 HEAD Check &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #51: Branching Checker &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #68: Libgit2 HEAD Check &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1542,12 +2078,15 @@
                   <span class="skill-name">Shell &amp; Bash Scripting</span>
                   <span class="skill-badge-level">Intermediate</span>
                 </div>
-                <p class="skill-desc">CLI automation, bare repo setup, argument quoting, path disambiguation with '--', and environment checks.</p>
+                <p class="skill-desc">CLI automation, bare repo setup, argument quoting, path disambiguation with '--',
+                  and environment checks.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #65: Quoted Paths Guide &rarr;</a>
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #69: Setup Prerequisites &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #65: Quoted Paths Guide &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #69: Setup Prerequisites &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1557,11 +2096,13 @@
                   <span class="skill-name">HTML5 &amp; Modern CSS</span>
                   <span class="skill-badge-level">Intermediate</span>
                 </div>
-                <p class="skill-desc">Semantic document architecture, accessible components, CSS Grid/Flexbox layouts, and standalone responsive design.</p>
+                <p class="skill-desc">Semantic document architecture, accessible components, CSS Grid/Flexbox layouts,
+                  and standalone responsive design.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/shivanshipandey11/Portfolio/blob/main/index.html" target="_blank" rel="noopener noreferrer" class="evidence-link">Portfolio Source Code &rarr;</a>
+                    <a href="https://github.com/shivanshipandey11/Portfolio/blob/main/index.html" target="_blank"
+                      rel="noopener noreferrer" class="evidence-link">Portfolio Source Code &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1580,12 +2121,15 @@
                   <span class="skill-name">Git Internal Plumbing (Object Store &amp; Index)</span>
                   <span class="skill-badge-level">Advanced Focus</span>
                 </div>
-                <p class="skill-desc">Direct manipulation of SHA-1 content-addressable storage, tree objects, and comparing hash-object with staging workflows.</p>
+                <p class="skill-desc">Direct manipulation of SHA-1 content-addressable storage, tree objects, and
+                  comparing hash-object with staging workflows.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #66: Hash-Object vs Staging &rarr;</a>
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #67: Zero-Staged Commits &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #66: Hash-Object vs Staging &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #67: Zero-Staged Commits &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1595,12 +2139,15 @@
                   <span class="skill-name">Refspecs &amp; Remote Tracking Architecture</span>
                   <span class="skill-badge-level">Intermediate</span>
                 </div>
-                <p class="skill-desc">Configuring fetch/push refspecs, tracking branch synchronization, non-fast-forward updates, and push strategies.</p>
+                <p class="skill-desc">Configuring fetch/push refspecs, tracking branch synchronization, non-fast-forward
+                  updates, and push strategies.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #52: Refspec Transitions &rarr;</a>
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #64: Topic Branch Workflows &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #52: Refspec Transitions &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #64: Topic Branch Workflows &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1610,12 +2157,15 @@
                   <span class="skill-name">Branch Topology &amp; Reflog Recovery</span>
                   <span class="skill-badge-level">Intermediate</span>
                 </div>
-                <p class="skill-desc">Reproducible multi-branch commit graphs, upstream tracking resolution, and rescuing orphaned commits using reflog.</p>
+                <p class="skill-desc">Reproducible multi-branch commit graphs, upstream tracking resolution, and
+                  rescuing orphaned commits using reflog.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #51: Branch Topology Harness &rarr;</a>
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #60: Reflog Recovery Guide &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #51: Branch Topology Harness &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #60: Reflog Recovery Guide &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1634,11 +2184,13 @@
                   <span class="skill-name">Prediction-and-Verification Exercises</span>
                   <span class="skill-badge-level">Applied</span>
                 </div>
-                <p class="skill-desc">Pedagogical test design requiring learners to predict system state prior to running automated assertions.</p>
+                <p class="skill-desc">Pedagogical test design requiring learners to predict system state prior to
+                  running automated assertions.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #70: Verification Exercise &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #70: Verification Exercise &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1648,11 +2200,13 @@
                   <span class="skill-name">Automated Test Harnesses &amp; Environment Checks</span>
                   <span class="skill-badge-level">Applied</span>
                 </div>
-                <p class="skill-desc">Deterministic test harnesses validating git versioning, user credentials, and bare repository dependencies.</p>
+                <p class="skill-desc">Deterministic test harnesses validating git versioning, user credentials, and bare
+                  repository dependencies.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #69: Setup Prerequisites &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #69: Setup Prerequisites &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1662,11 +2216,13 @@
                   <span class="skill-name">Libgit2 &amp; C API Systems Integration</span>
                   <span class="skill-badge-level">Foundation</span>
                 </div>
-                <p class="skill-desc">Head detachment mechanics, programmatic reference resolution, and libgit2 binding verification.</p>
+                <p class="skill-desc">Head detachment mechanics, programmatic reference resolution, and libgit2 binding
+                  verification.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #68: Libgit2 HEAD Check &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #68: Libgit2 HEAD Check &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1685,11 +2241,13 @@
                   <span class="skill-name">Algorithmic Problem Solving</span>
                   <span class="skill-badge-level">Continuous Practice</span>
                 </div>
-                <p class="skill-desc">Applied data structures, computational logic, string manipulation, and complexity analysis.</p>
+                <p class="skill-desc">Applied data structures, computational logic, string manipulation, and complexity
+                  analysis.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #70: Verification Logic &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #70: Verification Logic &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1699,12 +2257,15 @@
                   <span class="skill-name">Git Edge-Case Diagnosis</span>
                   <span class="skill-badge-level">Applied</span>
                 </div>
-                <p class="skill-desc">Resolving branch deletion collisions, disambiguating branch names matching filenames, and index repairs.</p>
+                <p class="skill-desc">Resolving branch deletion collisions, disambiguating branch names matching
+                  filenames, and index repairs.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #60: Fusion Recovery &rarr;</a>
-                    <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer" class="evidence-link">PR #67: Clean Staging Explanations &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #60: Fusion Recovery &rarr;</a>
+                    <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">PR #67: Clean Staging Explanations &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1714,11 +2275,13 @@
                   <span class="skill-name">GitHub Collaborative Workflows</span>
                   <span class="skill-badge-level">Proficient</span>
                 </div>
-                <p class="skill-desc">Forking, branch isolation, clear atomic pull request authoring, upstream syncing, and technical reviews.</p>
+                <p class="skill-desc">Forking, branch isolation, clear atomic pull request authoring, upstream syncing,
+                  and technical reviews.</p>
                 <div class="skill-evidence-box">
                   <span class="evidence-label">Direct Applied Evidence:</span>
                   <div class="evidence-links">
-                    <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer" class="evidence-link">Active Fork &amp; Branch History &rarr;</a>
+                    <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer"
+                      class="evidence-link">Active Fork &amp; Branch History &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1737,7 +2300,8 @@
           <span class="eyebrow">Course Core Requirement &bull; 3 Marks</span>
           <h2 class="sec-title">S&amp;AI <span class="grad-accent">Open-Source Contributions</span></h2>
           <p class="sec-subtitle">
-            All 10 official pull requests authored for the S&amp;AI project repository. Each entry details the assigned Task ID, summary of code modifications, and underlying technical rationale verified against GitHub records.
+            All 10 official pull requests authored for the S&amp;AI project repository. Each entry details the assigned
+            Task ID, summary of code modifications, and underlying technical rationale verified against GitHub records.
           </p>
         </div>
 
@@ -1745,14 +2309,17 @@
         <div class="repo-banner">
           <div class="repo-info">
             <h3>Course Repository: ProGit2</h3>
-            <p>10 pull requests authored and submitted by <strong>shivanshipandey11</strong> to verify Git internals and automation.</p>
+            <p>10 pull requests authored and submitted by <strong>shivanshipandey11</strong> to verify Git internals and
+              automation.</p>
           </div>
           <div class="repo-links-group">
-            <a href="https://github.com/S-AI-Projects/progit2" target="_blank" rel="noopener noreferrer" class="btn btn-sec btn-sm">
+            <a href="https://github.com/S-AI-Projects/progit2" target="_blank" rel="noopener noreferrer"
+              class="btn btn-sec btn-sm">
               <span>Upstream: S-AI-Projects/progit2</span>
               <span aria-hidden="true">&nearr;</span>
             </a>
-            <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+            <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer"
+              class="btn btn-accent btn-sm">
               <span>Fork: shivanshipandey11/progit2</span>
               <span aria-hidden="true">&nearr;</span>
             </a>
@@ -1771,16 +2338,20 @@
               <h3 class="pr-title">Add reproducible Git branching example and checker</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Added a self-contained, reproducible Git branching scenario and integrated an automated validation checker script that dynamically creates branch topologies and validates commit graph integrity.</p>
+                <p class="pr-block-text">Added a self-contained, reproducible Git branching scenario and integrated an
+                  automated validation checker script that dynamically creates branch topologies and validates commit
+                  graph integrity.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Readers require an automated, repeatable verification harness to confirm their local branching operations match the theoretical multi-pointer state described in the curriculum.</p>
+                <p class="pr-block-text">Readers require an automated, repeatable verification harness to confirm their
+                  local branching operations match the theoretical multi-pointer state described in the curriculum.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/51" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #51</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1797,16 +2368,19 @@
               <h3 class="pr-title">Show Git refspec state transitions</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Authored technical diagrams and documentation tracing how Git refspecs map source references to destination tracking references across fetch and push operations.</p>
+                <p class="pr-block-text">Authored technical diagrams and documentation tracing how Git refspecs map
+                  source references to destination tracking references across fetch and push operations.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Refspecs govern remote namespace mapping; clarifying state transitions prevents non-fast-forward failures and misunderstandings during complex remote synchronizations.</p>
+                <p class="pr-block-text">Refspecs govern remote namespace mapping; clarifying state transitions prevents
+                  non-fast-forward failures and misunderstandings during complex remote synchronizations.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/52" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #52</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1823,16 +2397,19 @@
               <h3 class="pr-title">Teach recovery from deleted Git Fusion branches</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Documented deterministic recovery procedures for restoring accidentally deleted branch references in Git Fusion environments using reflog and dangling commit SHA-1 resolution.</p>
+                <p class="pr-block-text">Documented deterministic recovery procedures for restoring accidentally deleted
+                  branch references in Git Fusion environments using reflog and dangling commit SHA-1 resolution.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">When branches are deleted in hybrid Git-Perforce systems, commits remain in the object store; documenting reflog discovery prevents data loss incidents in enterprise pipelines.</p>
+                <p class="pr-block-text">When branches are deleted in hybrid Git-Perforce systems, commits remain in the
+                  object store; documenting reflog discovery prevents data loss incidents in enterprise pipelines.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/60" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #60</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1849,16 +2426,19 @@
               <h3 class="pr-title">Clarify pushing topic branches in distributed workflows</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Refined guidelines and CLI commands for pushing local feature/topic branches to remotes with explicit upstream tracking flags (-u / --set-upstream).</p>
+                <p class="pr-block-text">Refined guidelines and CLI commands for pushing local feature/topic branches to
+                  remotes with explicit upstream tracking flags (-u / --set-upstream).</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Eliminates ambiguity regarding default push configurations across Git versions (simple vs. matching), ensuring contributors do not inadvertently publish unreviewed branches.</p>
+                <p class="pr-block-text">Eliminates ambiguity regarding default push configurations across Git versions
+                  (simple vs. matching), ensuring contributors do not inadvertently publish unreviewed branches.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/64" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #64</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1875,16 +2455,20 @@
               <h3 class="pr-title">Clarify quoted paths in remote branches guide</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Updated command examples to explicitly quote file paths containing spaces or special characters and introduced '--' path disambiguation syntax when referencing remote branches.</p>
+                <p class="pr-block-text">Updated command examples to explicitly quote file paths containing spaces or
+                  special characters and introduced '--' path disambiguation syntax when referencing remote branches.
+                </p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Prevents silent shell globbing failures and syntax errors when branch names match local filenames, reinforcing secure shell scripting practices.</p>
+                <p class="pr-block-text">Prevents silent shell globbing failures and syntax errors when branch names
+                  match local filenames, reinforcing secure shell scripting practices.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/65" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #65</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1901,16 +2485,19 @@
               <h3 class="pr-title">Compare hash-object and git add behavior</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Authored an architectural breakdown contrasting the low-level 'git hash-object -w' plumbing command with the high-level 'git add' porcelain command.</p>
+                <p class="pr-block-text">Authored an architectural breakdown contrasting the low-level 'git hash-object
+                  -w' plumbing command with the high-level 'git add' porcelain command.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Clarifies that hash-object merely stores loose objects into .git/objects without updating the index (.git/index), reinforcing comprehension of Git's three-tree model.</p>
+                <p class="pr-block-text">Clarifies that hash-object merely stores loose objects into .git/objects
+                  without updating the index (.git/index), reinforcing comprehension of Git's three-tree model.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/66" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #66</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1927,16 +2514,20 @@
               <h3 class="pr-title">Explain commits with no staged changes</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Documented the internal mechanics of 'git commit --allow-empty' and contrasted it with the default behavior where git commit fails when the index matches HEAD's tree.</p>
+                <p class="pr-block-text">Documented the internal mechanics of 'git commit --allow-empty' and contrasted
+                  it with the default behavior where git commit fails when the index matches HEAD's tree.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Explains tree object hashing mechanisms, preventing confusion regarding why unmodified worktrees abort commits by default while demonstrating empty commit utilities in CI triggers.</p>
+                <p class="pr-block-text">Explains tree object hashing mechanisms, preventing confusion regarding why
+                  unmodified worktrees abort commits by default while demonstrating empty commit utilities in CI
+                  triggers.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/67" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #67</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1953,16 +2544,19 @@
               <h3 class="pr-title">Add executable Libgit2 HEAD guide check</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Developed an executable validation check verifying Libgit2 programmatic behavior during HEAD reference resolution and detached HEAD state transitions.</p>
+                <p class="pr-block-text">Developed an executable validation check verifying Libgit2 programmatic
+                  behavior during HEAD reference resolution and detached HEAD state transitions.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Ensures instructional claims about C-level Libgit2 reference resolution remain synchronized with actual library behavior across upstream releases.</p>
+                <p class="pr-block-text">Ensures instructional claims about C-level Libgit2 reference resolution remain
+                  synchronized with actual library behavior across upstream releases.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/68" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #68</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -1979,16 +2573,20 @@
               <h3 class="pr-title">Add version control setup prerequisites and checks</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Created deterministic verification checks that validate system prerequisites (Git CLI version, user.name, user.email, and default branch configurations) prior to running tutorial exercises.</p>
+                <p class="pr-block-text">Created deterministic verification checks that validate system prerequisites
+                  (Git CLI version, user.name, user.email, and default branch configurations) prior to running tutorial
+                  exercises.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Eliminates environmental errors where subsequent verification steps fail due to missing identity configurations rather than learner conceptual mistakes.</p>
+                <p class="pr-block-text">Eliminates environmental errors where subsequent verification steps fail due to
+                  missing identity configurations rather than learner conceptual mistakes.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/69" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #69</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -2005,16 +2603,20 @@
               <h3 class="pr-title">Add prediction-and-verification exercise: 2 contributing</h3>
               <div class="pr-block">
                 <p class="pr-block-lbl">Code Modifications</p>
-                <p class="pr-block-text">Designed an interactive prediction-and-verification module covering distributed contributing workflows, requiring students to forecast merge base topologies before running automated verification scripts.</p>
+                <p class="pr-block-text">Designed an interactive prediction-and-verification module covering distributed
+                  contributing workflows, requiring students to forecast merge base topologies before running automated
+                  verification scripts.</p>
               </div>
               <div class="pr-block">
                 <p class="pr-block-lbl">Technical Rationale</p>
-                <p class="pr-block-text">Active prediction forces mental simulation of DAG transformations, producing measurably higher retention and conceptual mastery compared to passive reading.</p>
+                <p class="pr-block-text">Active prediction forces mental simulation of DAG transformations, producing
+                  measurably higher retention and conceptual mastery compared to passive reading.</p>
               </div>
             </div>
             <div class="pr-footer">
               <span class="pr-status-badge">&#10004; Verified Contribution</span>
-              <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2/pull/70" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View PR #70</span>
                 <span aria-hidden="true">&nearr;</span>
               </a>
@@ -2033,7 +2635,8 @@
           <span class="eyebrow">Technical Systems &amp; Implementations</span>
           <h2 class="sec-title">Featured <span class="grad-accent">Projects</span></h2>
           <p class="sec-subtitle">
-            Comprehensive technical projects covering problem statements, architectural solutions, technology stacks, individual contributions, and documented repositories.
+            Comprehensive technical projects covering problem statements, architectural solutions, technology stacks,
+            individual contributions, and documented repositories.
           </p>
         </div>
 
@@ -2049,17 +2652,23 @@
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Problem Statement</h4>
-                <p class="proj-sec-p">Version control instructional materials are typically static, leaving students without automated means to verify whether their local repositories, refspecs, and indices match expected internal states.</p>
+                <p class="proj-sec-p">Version control instructional materials are typically static, leaving students
+                  without automated means to verify whether their local repositories, refspecs, and indices match
+                  expected internal states.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Solution Architecture</h4>
-                <p class="proj-sec-p">Engineered an automated testing harness and interactive checker suite that spins up isolated temporary Git repositories, runs plumbing/porcelain sequences, and validates commit graph topologies and ref transitions.</p>
+                <p class="proj-sec-p">Engineered an automated testing harness and interactive checker suite that spins
+                  up isolated temporary Git repositories, runs plumbing/porcelain sequences, and validates commit graph
+                  topologies and ref transitions.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Individual Contribution</h4>
-                <p class="proj-sec-p">Sole author of 10 pull requests (R31-T031 through R31-T040). Developed the automated branching validation script, refspec transition diagnostics, and the prediction-and-verification testing framework.</p>
+                <p class="proj-sec-p">Sole author of 10 pull requests (R31-T031 through R31-T040). Developed the
+                  automated branching validation script, refspec transition diagnostics, and the
+                  prediction-and-verification testing framework.</p>
               </div>
 
               <div class="proj-tags">
@@ -2072,10 +2681,12 @@
             </div>
 
             <div class="proj-footer">
-              <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/shivanshipandey11/progit2" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>Fork Repository &nearr;</span>
               </a>
-              <a href="https://github.com/S-AI-Projects/progit2" target="_blank" rel="noopener noreferrer" class="btn btn-sec btn-sm">
+              <a href="https://github.com/S-AI-Projects/progit2" target="_blank" rel="noopener noreferrer"
+                class="btn btn-sec btn-sm">
                 <span>Upstream Repo &nearr;</span>
               </a>
             </div>
@@ -2092,17 +2703,22 @@
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Problem Statement</h4>
-                <p class="proj-sec-p">New developers struggle to navigate large open-source repositories and identify suitable first issues matching their skill level, leading to high drop-off rates.</p>
+                <p class="proj-sec-p">New developers struggle to navigate large open-source repositories and identify
+                  suitable first issues matching their skill level, leading to high drop-off rates.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Solution Architecture</h4>
-                <p class="proj-sec-p">Designed an intelligent discovery platform that indexes GitHub repositories, filters issues tagged 'good first issue', and uses skill-matching heuristics to guide developers through their first contribution.</p>
+                <p class="proj-sec-p">Designed an intelligent discovery platform that indexes GitHub repositories,
+                  filters issues tagged 'good first issue', and uses skill-matching heuristics to guide developers
+                  through their first contribution.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Individual Contribution</h4>
-                <p class="proj-sec-p">Implemented GitHub REST API querying pipelines in Python, structured data caching, and designed a responsive interface displaying curated issues categorized by language and issue complexity.</p>
+                <p class="proj-sec-p">Implemented GitHub REST API querying pipelines in Python, structured data caching,
+                  and designed a responsive interface displaying curated issues categorized by language and issue
+                  complexity.</p>
               </div>
 
               <div class="proj-tags">
@@ -2114,7 +2730,8 @@
             </div>
 
             <div class="proj-footer">
-              <a href="https://github.com/shivanshipandey11/contribai" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/shivanshipandey11/contribai" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View Repository &nearr;</span>
               </a>
               <span class="tag tag-green">&#10004; Active Development</span>
@@ -2132,17 +2749,21 @@
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Problem Statement</h4>
-                <p class="proj-sec-p">Individuals with visual impairments or limited digital literacy face steep barriers when accessing online services and educational platforms without assistive tools.</p>
+                <p class="proj-sec-p">Individuals with visual impairments or limited digital literacy face steep
+                  barriers when accessing online services and educational platforms without assistive tools.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Solution Architecture</h4>
-                <p class="proj-sec-p">Built an AI assistant integrating speech synthesis, natural language comprehension, and lightweight screen context reading to provide audio descriptions and step-by-step guidance.</p>
+                <p class="proj-sec-p">Built an AI assistant integrating speech synthesis, natural language
+                  comprehension, and lightweight screen context reading to provide audio descriptions and step-by-step
+                  guidance.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Individual Contribution</h4>
-                <p class="proj-sec-p">Developed dialogue routing pipelines in Python, integrated text-to-speech audio APIs, and engineered accessibility features conforming to WCAG 2.1 AA standards.</p>
+                <p class="proj-sec-p">Developed dialogue routing pipelines in Python, integrated text-to-speech audio
+                  APIs, and engineered accessibility features conforming to WCAG 2.1 AA standards.</p>
               </div>
 
               <div class="proj-tags">
@@ -2154,7 +2775,8 @@
             </div>
 
             <div class="proj-footer">
-              <a href="https://github.com/shivanshipandey11/sahayak-sathi-ai" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/shivanshipandey11/sahayak-sathi-ai" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View Repository &nearr;</span>
               </a>
               <span class="tag tag-blue">&#10004; Documented</span>
@@ -2172,17 +2794,22 @@
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Problem Statement</h4>
-                <p class="proj-sec-p">Traditional digital holiday greetings are static and lack personalized, interactive user agency, resulting in low emotional engagement during major cultural festivals.</p>
+                <p class="proj-sec-p">Traditional digital holiday greetings are static and lack personalized,
+                  interactive user agency, resulting in low emotional engagement during major cultural festivals.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Solution Architecture</h4>
-                <p class="proj-sec-p">Created an interactive web application allowing users to compose personalized greetings, light virtual earthen lamps (diyas), and share custom festive links rendered with pure CSS animations.</p>
+                <p class="proj-sec-p">Created an interactive web application allowing users to compose personalized
+                  greetings, light virtual earthen lamps (diyas), and share custom festive links rendered with pure CSS
+                  animations.</p>
               </div>
 
               <div class="proj-section-item">
                 <h4 class="proj-sec-title">Individual Contribution</h4>
-                <p class="proj-sec-p">Designed the entire user experience from scratch, implemented pure CSS glowing diya flicker effects, optimized SVG assets, and ensured zero-lag responsiveness across mobile screens.</p>
+                <p class="proj-sec-p">Designed the entire user experience from scratch, implemented pure CSS glowing
+                  diya flicker effects, optimized SVG assets, and ensured zero-lag responsiveness across mobile screens.
+                </p>
               </div>
 
               <div class="proj-tags">
@@ -2194,7 +2821,8 @@
             </div>
 
             <div class="proj-footer">
-              <a href="https://github.com/shivanshipandey11/diwaliglow" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm">
+              <a href="https://github.com/shivanshipandey11/diwaliglow" target="_blank" rel="noopener noreferrer"
+                class="btn btn-accent btn-sm">
                 <span>View Repository &nearr;</span>
               </a>
               <span class="tag tag-green">&#10004; Live Project</span>
@@ -2213,7 +2841,8 @@
           <span class="eyebrow">Milestones &amp; Evolution</span>
           <h2 class="sec-title">My <span class="grad-accent">Learning Journey</span></h2>
           <p class="sec-subtitle">
-            A chronological timeline of my progression from foundational programming to active open-source systems contributor.
+            A chronological timeline of my progression from foundational programming to active open-source systems
+            contributor.
           </p>
         </div>
 
@@ -2225,7 +2854,8 @@
               <span class="timeline-date">Phase 1 &bull; 2026</span>
               <h3 class="timeline-title">Programming Fundamentals &amp; Computational Thinking</h3>
               <p class="timeline-desc">
-                Began undergraduate study in Computer Science and Engineering (AI-ML). Immersed in Python programming, fundamental data structures, algorithmic problem solving, and building computational logic.
+                Began undergraduate study in Computer Science and Engineering (AI-ML). Immersed in Python programming,
+                fundamental data structures, algorithmic problem solving, and building computational logic.
               </p>
               <div class="tags-group">
                 <span class="tag">Python</span>
@@ -2242,7 +2872,8 @@
               <span class="timeline-date">Phase 2 &bull; Mid 2024</span>
               <h3 class="timeline-title">Web Standards, Responsive Architecture &amp; UI Design</h3>
               <p class="timeline-desc">
-                Learned semantic HTML5, modern CSS (Flexbox, Grid, keyframe animations), and user-centered design principles. Built practical projects including <strong>DiwaliGlow</strong> and responsive web apps.
+                Learned semantic HTML5, modern CSS (Flexbox, Grid, keyframe animations), and user-centered design
+                principles. Built practical projects including <strong>DiwaliGlow</strong> and responsive web apps.
               </p>
               <div class="tags-group">
                 <span class="tag">HTML5</span>
@@ -2259,7 +2890,9 @@
               <span class="timeline-date">Phase 3 &bull; Early 2026</span>
               <h3 class="timeline-title">Version Control Architecture &amp; Git Plumbing</h3>
               <p class="timeline-desc">
-                Delved into version control architecture beyond basic commands. Mastered Git internals: content-addressable object store, index staging mechanics, refspecs, and Libgit2 APIs through formal coursework and Coursera certification.
+                Delved into version control architecture beyond basic commands. Mastered Git internals:
+                content-addressable object store, index staging mechanics, refspecs, and Libgit2 APIs through formal
+                coursework and Coursera certification.
               </p>
               <div class="tags-group">
                 <span class="tag">Git Plumbing</span>
@@ -2276,7 +2909,9 @@
               <span class="timeline-date">Phase 4 &bull; Late 2026</span>
               <h3 class="timeline-title">S&amp;AI Open-Source Contributions (ProGit2)</h3>
               <p class="timeline-desc">
-                Authored and contributed 10 pull requests to the upstream ProGit2 repository (Tasks R31-T031 through R31-T040). Developed automated testing harnesses, shell assertions, and prediction-and-verification modules for systems education.
+                Authored and contributed 10 pull requests to the upstream ProGit2 repository (Tasks R31-T031 through
+                R31-T040). Developed automated testing harnesses, shell assertions, and prediction-and-verification
+                modules for systems education.
               </p>
               <div class="tags-group">
                 <span class="tag">10 Upstream PRs</span>
@@ -2293,7 +2928,8 @@
               <span class="timeline-date">Phase 5 &bull; 2030 &amp; Beyond</span>
               <h3 class="timeline-title">Production Systems &amp; Software Engineering Roles</h3>
               <p class="timeline-desc">
-                Actively seeking Software Engineering Internships and junior developer roles. Expanding focus into distributed systems, developer tooling, and building verified, high-scale software solutions.
+                Actively seeking Software Engineering Internships and junior developer roles. Expanding focus into
+                distributed systems, developer tooling, and building verified, high-scale software solutions.
               </p>
               <div class="tags-group">
                 <span class="tag">SWE Internship</span>
@@ -2315,7 +2951,8 @@
           <span class="eyebrow">Academic Background &bull; 1 Mark</span>
           <h2 class="sec-title">Education &amp; <span class="grad-accent">Achievements</span></h2>
           <p class="sec-subtitle">
-            Formal undergraduate academic background alongside verified competitive accomplishments, industry certifications, and verifiable external credentials.
+            Formal undergraduate academic background alongside verified competitive accomplishments, industry
+            certifications, and verifiable external credentials.
           </p>
         </div>
 
@@ -2364,8 +3001,10 @@
               <div class="ach-body">
                 <h4 class="ach-title">S&amp;AI Open-Source Contributor (ProGit2)</h4>
                 <p class="ach-date">Completion Date: November 2026</p>
-                <p class="ach-desc">Authored and successfully merged 10 verified pull requests addressing Git internal plumbing, automated branching checkers, and state transition verifications.</p>
-                <a href="https://github.com/S-AI-Projects/progit2/pulls?q=is%3Apr+author%3Ashivanshipandey11" target="_blank" rel="noopener noreferrer" class="ach-verify-link">
+                <p class="ach-desc">Authored and successfully merged 10 verified pull requests addressing Git internal
+                  plumbing, automated branching checkers, and state transition verifications.</p>
+                <a href="https://github.com/S-AI-Projects/progit2/pulls?q=is%3Apr+author%3Ashivanshipandey11"
+                  target="_blank" rel="noopener noreferrer" class="ach-verify-link">
                   <span>&#128279; Verify Official GitHub PR Records &nearr;</span>
                 </a>
               </div>
@@ -2377,8 +3016,10 @@
               <div class="ach-body">
                 <h4 class="ach-title">Version Control with Git Certification &mdash; Coursera</h4>
                 <p class="ach-date">Completion Date: August 2026</p>
-                <p class="ach-desc">Mastered distributed version control principles, branch management, merge conflict resolution, and remote collaborative workflows.</p>
-                <a href="https://www.coursera.org/account/accomplishments/verify/git-version-control" target="_blank" rel="noopener noreferrer" class="ach-verify-link">
+                <p class="ach-desc">Mastered distributed version control principles, branch management, merge conflict
+                  resolution, and remote collaborative workflows.</p>
+                <a href="https://www.coursera.org/account/accomplishments/verify/git-version-control" target="_blank"
+                  rel="noopener noreferrer" class="ach-verify-link">
                   <span>&#128279; Verify Certificate Credential &nearr;</span>
                 </a>
               </div>
@@ -2397,7 +3038,8 @@
           <span class="eyebrow">Connect &bull; 1 Mark</span>
           <h2 class="sec-title">Let's <span class="grad-accent">Connect &amp; Collaborate</span></h2>
           <p class="sec-subtitle">
-            I am actively seeking Software Engineering Internships and junior developer roles. Feel free to reach out via email, GitHub, or LinkedIn.
+            I am actively seeking Software Engineering Internships and junior developer roles. Feel free to reach out
+            via email, GitHub, or LinkedIn.
           </p>
         </div>
 
@@ -2405,13 +3047,25 @@
           <!-- Professional Email -->
           <div class="card contact-card">
             <div class="contact-icon" aria-hidden="true">&#9993;</div>
-            <h3 class="contact-name">Email</h3>
-            <a href="mailto:shivanshipandey11042008@gmail.com" class="contact-val" title="Click to send email directly">shivanshipandey11042008@gmail.com</a>
+            <h3 class="contact-name">Direct Email</h3>
+            
+            <!-- Email display with 1-click Copy Button -->
+            <div class="email-copy-wrapper">
+              <a href="mailto:shivanshipandey11042008@gmail.com" class="email-text" title="Click to compose email directly">shivanshipandey11042008@gmail.com</a>
+              <button type="button" class="copy-email-btn" onclick="navigator.clipboard.writeText('shivanshipandey11042008@gmail.com'); const btn=this; const orig=btn.innerHTML; btn.innerHTML='&#10004; Copied!'; btn.classList.add('copied'); setTimeout(()=>{ btn.innerHTML=orig; btn.classList.remove('copied'); }, 2200);" title="Copy email address to clipboard" aria-label="Copy email address">
+                <span class="copy-btn-icon" aria-hidden="true">&#128203;</span>
+                <span class="copy-btn-text">Copy</span>
+              </button>
+            </div>
+
             <div class="contact-btn-group">
-              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshipandey11042008@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn" title="Open Gmail web compose directly in your browser">
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshipandey11042008@gmail.com" target="_blank"
+                rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn"
+                title="Open Gmail web compose directly in your browser">
                 <span>Open in Gmail &nearr;</span>
               </a>
-              <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-sec btn-sm contact-btn" title="Open in default mail client">
+              <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-sec btn-sm contact-btn"
+                title="Open in default mail client">
                 <span>Mail App &rarr;</span>
               </a>
             </div>
@@ -2421,8 +3075,10 @@
           <div class="card contact-card">
             <div class="contact-icon" aria-hidden="true">&#128025;</div>
             <h3 class="contact-name">GitHub Handle</h3>
-            <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/shivanshipandey11</a>
-            <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn">
+            <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer"
+              class="contact-val">github.com/shivanshipandey11</a>
+            <a href="https://github.com/shivanshipandey11" target="_blank" rel="noopener noreferrer"
+              class="btn btn-accent btn-sm contact-btn">
               <span>View GitHub &nearr;</span>
             </a>
           </div>
@@ -2431,8 +3087,10 @@
           <div class="card contact-card">
             <div class="contact-icon" aria-hidden="true">&#128188;</div>
             <h3 class="contact-name">LinkedIn Profile</h3>
-            <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/shivanshipandey11</a>
-            <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm contact-btn">
+            <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer"
+              class="contact-val">linkedin.com/in/shivanshipandey11</a>
+            <a href="https://linkedin.com/in/shivanshipandey11" target="_blank" rel="noopener noreferrer"
+              class="btn btn-accent btn-sm contact-btn">
               <span>Connect on LinkedIn &nearr;</span>
             </a>
           </div>
@@ -2442,13 +3100,21 @@
         <div class="contact-invitation">
           <h3 class="invite-title">Open for Software Engineering Internships (Summer &bull; Fall 2025/2026)</h3>
           <p class="invite-desc">
-            Whether you want to discuss my S&amp;AI open-source contributions to ProGit2, version control internals, automated verification testing harnesses, or potential software engineering opportunities, my inbox is always open.
+            Whether you want to discuss my S&amp;AI open-source contributions to ProGit2, version control internals,
+            automated verification testing harnesses, or potential software engineering opportunities, my inbox is
+            always open.
           </p>
           <div class="invite-btns">
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshipandey11042008@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-pri" title="Compose in Gmail directly in your browser">
+            <button type="button" class="btn btn-accent" onclick="navigator.clipboard.writeText('shivanshipandey11042008@gmail.com'); const btn=this; const t=btn.querySelector('.invite-copy-label'); const orig=t.textContent; t.textContent='Copied to Clipboard! ✔'; setTimeout(()=>{ t.textContent=orig; }, 2200);" title="Copy email address to clipboard">
+              <span aria-hidden="true">&#128203;</span>
+              <span class="invite-copy-label">Copy Email</span>
+            </button>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanshipandey11042008@gmail.com" target="_blank"
+              rel="noopener noreferrer" class="btn btn-pri" title="Compose in Gmail directly in your browser">
               <span>Compose in Gmail (Web) &nearr;</span>
             </a>
-            <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-sec" title="Send via your default mail application">
+            <a href="mailto:shivanshipandey11042008@gmail.com" class="btn btn-sec"
+              title="Send via your default mail application">
               <span>Send via Mail App &rarr;</span>
             </a>
           </div>
@@ -2485,4 +3151,5 @@
   </footer>
 
 </body>
+
 </html>
